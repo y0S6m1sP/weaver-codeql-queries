@@ -1,0 +1,8 @@
+edges
+| GHSA-h9mq-f6q5-6c8m.java:12:26:12:55 | getenv(...) : String | GHSA-h9mq-f6q5-6c8m.java:19:32:19:38 | tainted | provenance | Src:MaD:46502  |
+nodes
+| GHSA-h9mq-f6q5-6c8m.java:12:26:12:55 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-h9mq-f6q5-6c8m.java:19:32:19:38 | tainted | semmle.label | tainted |
+subpaths
+#select
+| GHSA-h9mq-f6q5-6c8m.java:19:32:19:38 | tainted | GHSA-h9mq-f6q5-6c8m.java:12:26:12:55 | getenv(...) : String | GHSA-h9mq-f6q5-6c8m.java:19:32:19:38 | tainted | GHSA-h9mq-f6q5-6c8m |

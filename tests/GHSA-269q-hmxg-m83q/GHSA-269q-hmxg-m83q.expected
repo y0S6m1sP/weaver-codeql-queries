@@ -1,0 +1,3 @@
+| GHSA-269q-hmxg-m83q.java:8:42:8:69 | new DefaultHttpDataFactory(...) | GHSA-269q-hmxg-m83q |
+| GHSA-269q-hmxg-m83q.java:15:42:15:73 | new DefaultHttpDataFactory(...) | GHSA-269q-hmxg-m83q |
+| GHSA-269q-hmxg-m83q.java:22:42:22:76 | new DefaultHttpDataFactory(...) | GHSA-269q-hmxg-m83q |

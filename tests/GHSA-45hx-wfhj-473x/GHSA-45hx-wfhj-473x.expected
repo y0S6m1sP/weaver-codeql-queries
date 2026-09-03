@@ -1,0 +1,2 @@
+| GHSA-45hx-wfhj-473x.java:10:25:10:66 | createWebServer(...) | GHSA-45hx-wfhj-473x |
+| GHSA-45hx-wfhj-473x.java:17:30:17:45 | new WebServlet(...) | GHSA-45hx-wfhj-473x |

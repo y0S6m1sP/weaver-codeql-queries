@@ -1,0 +1,12 @@
+edges
+| GHSA-j288-q9x7-2f5v.java:7:28:7:57 | getenv(...) : String | GHSA-j288-q9x7-2f5v.java:8:46:8:54 | className | provenance | Src:MaD:46502  |
+| GHSA-j288-q9x7-2f5v.java:15:28:15:57 | getenv(...) : String | GHSA-j288-q9x7-2f5v.java:17:54:17:62 | className | provenance | Src:MaD:46502  |
+nodes
+| GHSA-j288-q9x7-2f5v.java:7:28:7:57 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-j288-q9x7-2f5v.java:8:46:8:54 | className | semmle.label | className |
+| GHSA-j288-q9x7-2f5v.java:15:28:15:57 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-j288-q9x7-2f5v.java:17:54:17:62 | className | semmle.label | className |
+subpaths
+#select
+| GHSA-j288-q9x7-2f5v.java:8:46:8:54 | className | GHSA-j288-q9x7-2f5v.java:7:28:7:57 | getenv(...) : String | GHSA-j288-q9x7-2f5v.java:8:46:8:54 | className | GHSA-j288-q9x7-2f5v |
+| GHSA-j288-q9x7-2f5v.java:17:54:17:62 | className | GHSA-j288-q9x7-2f5v.java:15:28:15:57 | getenv(...) : String | GHSA-j288-q9x7-2f5v.java:17:54:17:62 | className | GHSA-j288-q9x7-2f5v |

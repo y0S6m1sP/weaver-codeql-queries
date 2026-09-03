@@ -1,0 +1,8 @@
+edges
+| GHSA-gwrp-pvrq-jmwv.java:7:27:7:59 | getenv(...) : String | GHSA-gwrp-pvrq-jmwv.java:8:40:8:47 | filename | provenance | Src:MaD:46502  |
+nodes
+| GHSA-gwrp-pvrq-jmwv.java:7:27:7:59 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-gwrp-pvrq-jmwv.java:8:40:8:47 | filename | semmle.label | filename |
+subpaths
+#select
+| GHSA-gwrp-pvrq-jmwv.java:8:40:8:47 | filename | GHSA-gwrp-pvrq-jmwv.java:7:27:7:59 | getenv(...) : String | GHSA-gwrp-pvrq-jmwv.java:8:40:8:47 | filename | GHSA-gwrp-pvrq-jmwv |

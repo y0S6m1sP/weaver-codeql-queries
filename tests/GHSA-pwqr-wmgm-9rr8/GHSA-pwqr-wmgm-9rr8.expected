@@ -1,0 +1,2 @@
+| GHSA-pwqr-wmgm-9rr8.java:10:38:10:61 | new HttpRequestDecoder(...) | GHSA-pwqr-wmgm-9rr8 |
+| GHSA-pwqr-wmgm-9rr8.java:17:33:17:53 | new HttpServerCodec(...) | GHSA-pwqr-wmgm-9rr8 |

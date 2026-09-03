@@ -1,0 +1,30 @@
+edges
+| GHSA-4cx2-fc23-5wg6.java:11:24:11:55 | getenv(...) : String | GHSA-4cx2-fc23-5wg6.java:13:70:13:74 | input : String | provenance | Src:MaD:46502  |
+| GHSA-4cx2-fc23-5wg6.java:13:25:13:87 | generateCertPath(...) : CertPath | GHSA-4cx2-fc23-5wg6.java:14:66:14:69 | path | provenance |  |
+| GHSA-4cx2-fc23-5wg6.java:13:45:13:86 | new ByteArrayInputStream(...) : ByteArrayInputStream | GHSA-4cx2-fc23-5wg6.java:13:25:13:87 | generateCertPath(...) : CertPath | provenance | Config |
+| GHSA-4cx2-fc23-5wg6.java:13:70:13:74 | input : String | GHSA-4cx2-fc23-5wg6.java:13:70:13:85 | getBytes(...) : byte[] | provenance | MaD:46551 |
+| GHSA-4cx2-fc23-5wg6.java:13:70:13:85 | getBytes(...) : byte[] | GHSA-4cx2-fc23-5wg6.java:13:45:13:86 | new ByteArrayInputStream(...) : ByteArrayInputStream | provenance | MaD:46393 |
+| GHSA-4cx2-fc23-5wg6.java:13:70:13:85 | getBytes(...) : byte[] | GHSA-4cx2-fc23-5wg6.java:13:45:13:86 | new ByteArrayInputStream(...) : ByteArrayInputStream | provenance | inputStreamWrapper |
+| GHSA-4cx2-fc23-5wg6.java:21:24:21:55 | getenv(...) : String | GHSA-4cx2-fc23-5wg6.java:23:70:23:74 | input : String | provenance | Src:MaD:46502  |
+| GHSA-4cx2-fc23-5wg6.java:23:25:23:87 | generateCertPath(...) : CertPath | GHSA-4cx2-fc23-5wg6.java:25:23:25:26 | path | provenance |  |
+| GHSA-4cx2-fc23-5wg6.java:23:45:23:86 | new ByteArrayInputStream(...) : ByteArrayInputStream | GHSA-4cx2-fc23-5wg6.java:23:25:23:87 | generateCertPath(...) : CertPath | provenance | Config |
+| GHSA-4cx2-fc23-5wg6.java:23:70:23:74 | input : String | GHSA-4cx2-fc23-5wg6.java:23:70:23:85 | getBytes(...) : byte[] | provenance | MaD:46551 |
+| GHSA-4cx2-fc23-5wg6.java:23:70:23:85 | getBytes(...) : byte[] | GHSA-4cx2-fc23-5wg6.java:23:45:23:86 | new ByteArrayInputStream(...) : ByteArrayInputStream | provenance | MaD:46393 |
+| GHSA-4cx2-fc23-5wg6.java:23:70:23:85 | getBytes(...) : byte[] | GHSA-4cx2-fc23-5wg6.java:23:45:23:86 | new ByteArrayInputStream(...) : ByteArrayInputStream | provenance | inputStreamWrapper |
+nodes
+| GHSA-4cx2-fc23-5wg6.java:11:24:11:55 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-4cx2-fc23-5wg6.java:13:25:13:87 | generateCertPath(...) : CertPath | semmle.label | generateCertPath(...) : CertPath |
+| GHSA-4cx2-fc23-5wg6.java:13:45:13:86 | new ByteArrayInputStream(...) : ByteArrayInputStream | semmle.label | new ByteArrayInputStream(...) : ByteArrayInputStream |
+| GHSA-4cx2-fc23-5wg6.java:13:70:13:74 | input : String | semmle.label | input : String |
+| GHSA-4cx2-fc23-5wg6.java:13:70:13:85 | getBytes(...) : byte[] | semmle.label | getBytes(...) : byte[] |
+| GHSA-4cx2-fc23-5wg6.java:14:66:14:69 | path | semmle.label | path |
+| GHSA-4cx2-fc23-5wg6.java:21:24:21:55 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-4cx2-fc23-5wg6.java:23:25:23:87 | generateCertPath(...) : CertPath | semmle.label | generateCertPath(...) : CertPath |
+| GHSA-4cx2-fc23-5wg6.java:23:45:23:86 | new ByteArrayInputStream(...) : ByteArrayInputStream | semmle.label | new ByteArrayInputStream(...) : ByteArrayInputStream |
+| GHSA-4cx2-fc23-5wg6.java:23:70:23:74 | input : String | semmle.label | input : String |
+| GHSA-4cx2-fc23-5wg6.java:23:70:23:85 | getBytes(...) : byte[] | semmle.label | getBytes(...) : byte[] |
+| GHSA-4cx2-fc23-5wg6.java:25:23:25:26 | path | semmle.label | path |
+subpaths
+#select
+| GHSA-4cx2-fc23-5wg6.java:14:66:14:69 | path | GHSA-4cx2-fc23-5wg6.java:11:24:11:55 | getenv(...) : String | GHSA-4cx2-fc23-5wg6.java:14:66:14:69 | path | GHSA-4cx2-fc23-5wg6 |
+| GHSA-4cx2-fc23-5wg6.java:25:23:25:26 | path | GHSA-4cx2-fc23-5wg6.java:21:24:21:55 | getenv(...) : String | GHSA-4cx2-fc23-5wg6.java:25:23:25:26 | path | GHSA-4cx2-fc23-5wg6 |

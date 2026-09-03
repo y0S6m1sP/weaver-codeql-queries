@@ -1,0 +1,8 @@
+edges
+| GHSA-pr98-23f8-jwxv.java:7:24:7:53 | getenv(...) : String | GHSA-pr98-23f8-jwxv.java:9:33:9:37 | input | provenance | Src:MaD:46502  |
+nodes
+| GHSA-pr98-23f8-jwxv.java:7:24:7:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-pr98-23f8-jwxv.java:9:33:9:37 | input | semmle.label | input |
+subpaths
+#select
+| GHSA-pr98-23f8-jwxv.java:9:33:9:37 | input | GHSA-pr98-23f8-jwxv.java:7:24:7:53 | getenv(...) : String | GHSA-pr98-23f8-jwxv.java:9:33:9:37 | input | GHSA-pr98-23f8-jwxv |

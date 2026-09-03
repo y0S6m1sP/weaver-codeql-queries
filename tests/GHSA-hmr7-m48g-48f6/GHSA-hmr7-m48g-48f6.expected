@@ -1,0 +1,2 @@
+| GHSA-hmr7-m48g-48f6.java:10:29:10:51 | new HttpParser(...) | GHSA-hmr7-m48g-48f6 |
+| GHSA-hmr7-m48g-48f6.java:18:41:18:73 | new HttpConnectionFactory(...) | GHSA-hmr7-m48g-48f6 |

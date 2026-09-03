@@ -1,0 +1,15 @@
+edges
+| GHSA-4g9r-vxhx-9pgx.java:11:24:11:53 | getenv(...) : String | GHSA-4g9r-vxhx-9pgx.java:12:24:12:28 | input : String | provenance | Src:MaD:46502  |
+| GHSA-4g9r-vxhx-9pgx.java:12:24:12:28 | input : String | GHSA-4g9r-vxhx-9pgx.java:12:24:12:39 | getBytes(...) : byte[] | provenance | MaD:46551 |
+| GHSA-4g9r-vxhx-9pgx.java:12:24:12:39 | getBytes(...) : byte[] | GHSA-4g9r-vxhx-9pgx.java:13:64:13:94 | new ByteArrayInputStream(...) | provenance | inputStreamWrapper |
+| GHSA-4g9r-vxhx-9pgx.java:12:24:12:39 | getBytes(...) : byte[] | GHSA-4g9r-vxhx-9pgx.java:13:89:13:93 | bytes : byte[] | provenance |  |
+| GHSA-4g9r-vxhx-9pgx.java:13:89:13:93 | bytes : byte[] | GHSA-4g9r-vxhx-9pgx.java:13:64:13:94 | new ByteArrayInputStream(...) | provenance | MaD:46393 |
+nodes
+| GHSA-4g9r-vxhx-9pgx.java:11:24:11:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-4g9r-vxhx-9pgx.java:12:24:12:28 | input : String | semmle.label | input : String |
+| GHSA-4g9r-vxhx-9pgx.java:12:24:12:39 | getBytes(...) : byte[] | semmle.label | getBytes(...) : byte[] |
+| GHSA-4g9r-vxhx-9pgx.java:13:64:13:94 | new ByteArrayInputStream(...) | semmle.label | new ByteArrayInputStream(...) |
+| GHSA-4g9r-vxhx-9pgx.java:13:89:13:93 | bytes : byte[] | semmle.label | bytes : byte[] |
+subpaths
+#select
+| GHSA-4g9r-vxhx-9pgx.java:13:64:13:94 | new ByteArrayInputStream(...) | GHSA-4g9r-vxhx-9pgx.java:11:24:11:53 | getenv(...) : String | GHSA-4g9r-vxhx-9pgx.java:13:64:13:94 | new ByteArrayInputStream(...) | GHSA-4g9r-vxhx-9pgx |

@@ -1,0 +1,12 @@
+edges
+| GHSA-c4r9-r8fh-9vj2.java:7:24:7:53 | getenv(...) : String | GHSA-c4r9-r8fh-9vj2.java:9:19:9:23 | input | provenance | Src:MaD:46502  |
+| GHSA-c4r9-r8fh-9vj2.java:15:24:15:53 | getenv(...) : String | GHSA-c4r9-r8fh-9vj2.java:17:21:17:25 | input | provenance | Src:MaD:46502  |
+nodes
+| GHSA-c4r9-r8fh-9vj2.java:7:24:7:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-c4r9-r8fh-9vj2.java:9:19:9:23 | input | semmle.label | input |
+| GHSA-c4r9-r8fh-9vj2.java:15:24:15:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-c4r9-r8fh-9vj2.java:17:21:17:25 | input | semmle.label | input |
+subpaths
+#select
+| GHSA-c4r9-r8fh-9vj2.java:9:19:9:23 | input | GHSA-c4r9-r8fh-9vj2.java:7:24:7:53 | getenv(...) : String | GHSA-c4r9-r8fh-9vj2.java:9:19:9:23 | input | GHSA-c4r9-r8fh-9vj2 |
+| GHSA-c4r9-r8fh-9vj2.java:17:21:17:25 | input | GHSA-c4r9-r8fh-9vj2.java:15:24:15:53 | getenv(...) : String | GHSA-c4r9-r8fh-9vj2.java:17:21:17:25 | input | GHSA-c4r9-r8fh-9vj2 |

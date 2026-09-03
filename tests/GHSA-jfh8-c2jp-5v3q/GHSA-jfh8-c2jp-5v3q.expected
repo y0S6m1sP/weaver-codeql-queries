@@ -1,0 +1,24 @@
+edges
+| GHSA-jfh8-c2jp-5v3q.java:13:24:13:53 | getenv(...) : String | GHSA-jfh8-c2jp-5v3q.java:14:21:14:25 | input | provenance | Src:MaD:46502 Sink:MaD:52164 |
+| GHSA-jfh8-c2jp-5v3q.java:22:24:22:53 | getenv(...) : String | GHSA-jfh8-c2jp-5v3q.java:24:21:24:23 | msg | provenance | Src:MaD:46502 Sink:MaD:52317 |
+| GHSA-jfh8-c2jp-5v3q.java:32:24:32:53 | getenv(...) : String | GHSA-jfh8-c2jp-5v3q.java:33:22:33:26 | input | provenance | Src:MaD:46502 Sink:MaD:53127 |
+| GHSA-jfh8-c2jp-5v3q.java:42:24:42:53 | getenv(...) : String | GHSA-jfh8-c2jp-5v3q.java:43:31:43:35 | input | provenance | Src:MaD:46502 Sink:MaD:52142 |
+| GHSA-jfh8-c2jp-5v3q.java:51:24:51:53 | getenv(...) : String | GHSA-jfh8-c2jp-5v3q.java:52:32:52:36 | input | provenance | Src:MaD:46502 Sink:MaD:52211 |
+nodes
+| GHSA-jfh8-c2jp-5v3q.java:13:24:13:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-jfh8-c2jp-5v3q.java:14:21:14:25 | input | semmle.label | input |
+| GHSA-jfh8-c2jp-5v3q.java:22:24:22:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-jfh8-c2jp-5v3q.java:24:21:24:23 | msg | semmle.label | msg |
+| GHSA-jfh8-c2jp-5v3q.java:32:24:32:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-jfh8-c2jp-5v3q.java:33:22:33:26 | input | semmle.label | input |
+| GHSA-jfh8-c2jp-5v3q.java:42:24:42:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-jfh8-c2jp-5v3q.java:43:31:43:35 | input | semmle.label | input |
+| GHSA-jfh8-c2jp-5v3q.java:51:24:51:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-jfh8-c2jp-5v3q.java:52:32:52:36 | input | semmle.label | input |
+subpaths
+#select
+| GHSA-jfh8-c2jp-5v3q.java:14:21:14:25 | input | GHSA-jfh8-c2jp-5v3q.java:13:24:13:53 | getenv(...) : String | GHSA-jfh8-c2jp-5v3q.java:14:21:14:25 | input | GHSA-jfh8-c2jp-5v3q |
+| GHSA-jfh8-c2jp-5v3q.java:24:21:24:23 | msg | GHSA-jfh8-c2jp-5v3q.java:22:24:22:53 | getenv(...) : String | GHSA-jfh8-c2jp-5v3q.java:24:21:24:23 | msg | GHSA-jfh8-c2jp-5v3q |
+| GHSA-jfh8-c2jp-5v3q.java:33:22:33:26 | input | GHSA-jfh8-c2jp-5v3q.java:32:24:32:53 | getenv(...) : String | GHSA-jfh8-c2jp-5v3q.java:33:22:33:26 | input | GHSA-jfh8-c2jp-5v3q |
+| GHSA-jfh8-c2jp-5v3q.java:43:31:43:35 | input | GHSA-jfh8-c2jp-5v3q.java:42:24:42:53 | getenv(...) : String | GHSA-jfh8-c2jp-5v3q.java:43:31:43:35 | input | GHSA-jfh8-c2jp-5v3q |
+| GHSA-jfh8-c2jp-5v3q.java:52:32:52:36 | input | GHSA-jfh8-c2jp-5v3q.java:51:24:51:53 | getenv(...) : String | GHSA-jfh8-c2jp-5v3q.java:52:32:52:36 | input | GHSA-jfh8-c2jp-5v3q |

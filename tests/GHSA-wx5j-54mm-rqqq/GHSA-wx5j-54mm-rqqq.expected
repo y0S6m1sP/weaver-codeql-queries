@@ -1,0 +1,16 @@
+edges
+| GHSA-wx5j-54mm-rqqq.java:8:29:8:64 | getenv(...) : String | GHSA-wx5j-54mm-rqqq.java:10:21:10:30 | headerName | provenance | Src:MaD:46502  |
+| GHSA-wx5j-54mm-rqqq.java:17:29:17:64 | getenv(...) : String | GHSA-wx5j-54mm-rqqq.java:19:21:19:30 | headerName | provenance | Src:MaD:46502  |
+| GHSA-wx5j-54mm-rqqq.java:26:29:26:64 | getenv(...) : String | GHSA-wx5j-54mm-rqqq.java:28:21:28:30 | headerName | provenance | Src:MaD:46502  |
+nodes
+| GHSA-wx5j-54mm-rqqq.java:8:29:8:64 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-wx5j-54mm-rqqq.java:10:21:10:30 | headerName | semmle.label | headerName |
+| GHSA-wx5j-54mm-rqqq.java:17:29:17:64 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-wx5j-54mm-rqqq.java:19:21:19:30 | headerName | semmle.label | headerName |
+| GHSA-wx5j-54mm-rqqq.java:26:29:26:64 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-wx5j-54mm-rqqq.java:28:21:28:30 | headerName | semmle.label | headerName |
+subpaths
+#select
+| GHSA-wx5j-54mm-rqqq.java:10:21:10:30 | headerName | GHSA-wx5j-54mm-rqqq.java:8:29:8:64 | getenv(...) : String | GHSA-wx5j-54mm-rqqq.java:10:21:10:30 | headerName | GHSA-wx5j-54mm-rqqq |
+| GHSA-wx5j-54mm-rqqq.java:19:21:19:30 | headerName | GHSA-wx5j-54mm-rqqq.java:17:29:17:64 | getenv(...) : String | GHSA-wx5j-54mm-rqqq.java:19:21:19:30 | headerName | GHSA-wx5j-54mm-rqqq |
+| GHSA-wx5j-54mm-rqqq.java:28:21:28:30 | headerName | GHSA-wx5j-54mm-rqqq.java:26:29:26:64 | getenv(...) : String | GHSA-wx5j-54mm-rqqq.java:28:21:28:30 | headerName | GHSA-wx5j-54mm-rqqq |

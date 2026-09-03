@@ -1,0 +1,16 @@
+edges
+| GHSA-727h-hrw8-jg8q.java:11:26:11:48 | getenv(...) : String | GHSA-727h-hrw8-jg8q.java:12:44:12:50 | tainted | provenance | Src:MaD:46502 Sink:MaD:47037 |
+| GHSA-727h-hrw8-jg8q.java:18:26:18:53 | getenv(...) : String | GHSA-727h-hrw8-jg8q.java:20:26:20:32 | tainted | provenance | Src:MaD:46502  |
+| GHSA-727h-hrw8-jg8q.java:26:26:26:54 | getenv(...) : String | GHSA-727h-hrw8-jg8q.java:28:27:28:33 | tainted | provenance | Src:MaD:46502  |
+nodes
+| GHSA-727h-hrw8-jg8q.java:11:26:11:48 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-727h-hrw8-jg8q.java:12:44:12:50 | tainted | semmle.label | tainted |
+| GHSA-727h-hrw8-jg8q.java:18:26:18:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-727h-hrw8-jg8q.java:20:26:20:32 | tainted | semmle.label | tainted |
+| GHSA-727h-hrw8-jg8q.java:26:26:26:54 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-727h-hrw8-jg8q.java:28:27:28:33 | tainted | semmle.label | tainted |
+subpaths
+#select
+| GHSA-727h-hrw8-jg8q.java:12:44:12:50 | tainted | GHSA-727h-hrw8-jg8q.java:11:26:11:48 | getenv(...) : String | GHSA-727h-hrw8-jg8q.java:12:44:12:50 | tainted | GHSA-727h-hrw8-jg8q |
+| GHSA-727h-hrw8-jg8q.java:20:26:20:32 | tainted | GHSA-727h-hrw8-jg8q.java:18:26:18:53 | getenv(...) : String | GHSA-727h-hrw8-jg8q.java:20:26:20:32 | tainted | GHSA-727h-hrw8-jg8q |
+| GHSA-727h-hrw8-jg8q.java:28:27:28:33 | tainted | GHSA-727h-hrw8-jg8q.java:26:26:26:54 | getenv(...) : String | GHSA-727h-hrw8-jg8q.java:28:27:28:33 | tainted | GHSA-727h-hrw8-jg8q |

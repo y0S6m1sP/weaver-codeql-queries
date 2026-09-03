@@ -1,0 +1,3 @@
+| GHSA-6p4f-wcwh-5vvm.java:10:9:10:49 | addResourceHandler(...) | GHSA-6p4f-wcwh-5vvm |
+| GHSA-6p4f-wcwh-5vvm.java:10:9:10:92 | addResourceLocations(...) | GHSA-6p4f-wcwh-5vvm |
+| GHSA-6p4f-wcwh-5vvm.java:17:9:17:57 | resources(...) | GHSA-6p4f-wcwh-5vvm |

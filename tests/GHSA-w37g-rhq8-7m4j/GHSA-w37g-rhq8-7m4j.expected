@@ -1,0 +1,12 @@
+edges
+| GHSA-w37g-rhq8-7m4j.java:7:24:7:53 | getenv(...) : String | GHSA-w37g-rhq8-7m4j.java:9:19:9:23 | input | provenance | Src:MaD:46502  |
+| GHSA-w37g-rhq8-7m4j.java:15:24:15:53 | getenv(...) : String | GHSA-w37g-rhq8-7m4j.java:17:21:17:25 | input | provenance | Src:MaD:46502  |
+nodes
+| GHSA-w37g-rhq8-7m4j.java:7:24:7:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-w37g-rhq8-7m4j.java:9:19:9:23 | input | semmle.label | input |
+| GHSA-w37g-rhq8-7m4j.java:15:24:15:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-w37g-rhq8-7m4j.java:17:21:17:25 | input | semmle.label | input |
+subpaths
+#select
+| GHSA-w37g-rhq8-7m4j.java:9:19:9:23 | input | GHSA-w37g-rhq8-7m4j.java:7:24:7:53 | getenv(...) : String | GHSA-w37g-rhq8-7m4j.java:9:19:9:23 | input | GHSA-w37g-rhq8-7m4j |
+| GHSA-w37g-rhq8-7m4j.java:17:21:17:25 | input | GHSA-w37g-rhq8-7m4j.java:15:24:15:53 | getenv(...) : String | GHSA-w37g-rhq8-7m4j.java:17:21:17:25 | input | GHSA-w37g-rhq8-7m4j |

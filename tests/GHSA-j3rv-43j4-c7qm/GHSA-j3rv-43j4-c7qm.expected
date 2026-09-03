@@ -1,0 +1,8 @@
+edges
+| GHSA-j3rv-43j4-c7qm.java:10:24:10:53 | getenv(...) : String | GHSA-j3rv-43j4-c7qm.java:13:41:13:45 | input | provenance | Src:MaD:46502  |
+nodes
+| GHSA-j3rv-43j4-c7qm.java:10:24:10:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-j3rv-43j4-c7qm.java:13:41:13:45 | input | semmle.label | input |
+subpaths
+#select
+| GHSA-j3rv-43j4-c7qm.java:13:41:13:45 | input | GHSA-j3rv-43j4-c7qm.java:10:24:10:53 | getenv(...) : String | GHSA-j3rv-43j4-c7qm.java:13:41:13:45 | input | GHSA-j3rv-43j4-c7qm |

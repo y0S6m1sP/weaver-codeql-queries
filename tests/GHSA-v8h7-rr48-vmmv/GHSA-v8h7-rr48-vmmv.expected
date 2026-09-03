@@ -1,0 +1,12 @@
+edges
+| GHSA-v8h7-rr48-vmmv.java:10:22:10:49 | getenv(...) : String | GHSA-v8h7-rr48-vmmv.java:12:24:12:26 | uri | provenance | Src:MaD:46502 Sink:MaD:45686 |
+| GHSA-v8h7-rr48-vmmv.java:19:22:19:49 | getenv(...) : String | GHSA-v8h7-rr48-vmmv.java:21:24:21:26 | uri | provenance | Src:MaD:46502 Sink:MaD:45686 |
+nodes
+| GHSA-v8h7-rr48-vmmv.java:10:22:10:49 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-v8h7-rr48-vmmv.java:12:24:12:26 | uri | semmle.label | uri |
+| GHSA-v8h7-rr48-vmmv.java:19:22:19:49 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-v8h7-rr48-vmmv.java:21:24:21:26 | uri | semmle.label | uri |
+subpaths
+#select
+| GHSA-v8h7-rr48-vmmv.java:12:24:12:26 | uri | GHSA-v8h7-rr48-vmmv.java:10:22:10:49 | getenv(...) : String | GHSA-v8h7-rr48-vmmv.java:12:24:12:26 | uri | GHSA-v8h7-rr48-vmmv |
+| GHSA-v8h7-rr48-vmmv.java:21:24:21:26 | uri | GHSA-v8h7-rr48-vmmv.java:19:22:19:49 | getenv(...) : String | GHSA-v8h7-rr48-vmmv.java:21:24:21:26 | uri | GHSA-v8h7-rr48-vmmv |

@@ -1,0 +1,2 @@
+| GHSA-4h8f-2wvx-gg5w.java:8:45:8:74 | new BouncyCastleJsseProvider(...) | GHSA-4h8f-2wvx-gg5w |
+| GHSA-4h8f-2wvx-gg5w.java:15:45:15:78 | new BouncyCastleJsseProvider(...) | GHSA-4h8f-2wvx-gg5w |

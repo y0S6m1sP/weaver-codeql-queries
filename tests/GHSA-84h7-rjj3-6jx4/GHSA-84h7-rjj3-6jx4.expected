@@ -1,0 +1,12 @@
+edges
+| GHSA-84h7-rjj3-6jx4.java:10:22:10:49 | getenv(...) : String | GHSA-84h7-rjj3-6jx4.java:11:99:11:101 | uri | provenance | Src:MaD:46502 Sink:MaD:45685 |
+| GHSA-84h7-rjj3-6jx4.java:18:22:18:49 | getenv(...) : String | GHSA-84h7-rjj3-6jx4.java:20:78:20:80 | uri | provenance | Src:MaD:46502  |
+nodes
+| GHSA-84h7-rjj3-6jx4.java:10:22:10:49 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-84h7-rjj3-6jx4.java:11:99:11:101 | uri | semmle.label | uri |
+| GHSA-84h7-rjj3-6jx4.java:18:22:18:49 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-84h7-rjj3-6jx4.java:20:78:20:80 | uri | semmle.label | uri |
+subpaths
+#select
+| GHSA-84h7-rjj3-6jx4.java:11:99:11:101 | uri | GHSA-84h7-rjj3-6jx4.java:10:22:10:49 | getenv(...) : String | GHSA-84h7-rjj3-6jx4.java:11:99:11:101 | uri | GHSA-84h7-rjj3-6jx4 |
+| GHSA-84h7-rjj3-6jx4.java:20:78:20:80 | uri | GHSA-84h7-rjj3-6jx4.java:18:22:18:49 | getenv(...) : String | GHSA-84h7-rjj3-6jx4.java:20:78:20:80 | uri | GHSA-84h7-rjj3-6jx4 |

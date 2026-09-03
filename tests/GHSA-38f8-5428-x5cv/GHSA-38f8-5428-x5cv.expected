@@ -1,0 +1,2 @@
+| GHSA-38f8-5428-x5cv.java:10:38:10:61 | new HttpRequestDecoder(...) | GHSA-38f8-5428-x5cv |
+| GHSA-38f8-5428-x5cv.java:17:33:17:53 | new HttpServerCodec(...) | GHSA-38f8-5428-x5cv |

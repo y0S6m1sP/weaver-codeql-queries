@@ -1,0 +1,12 @@
+edges
+| GHSA-mg83-c7gq-rv5c.java:8:30:8:62 | getenv(...) : String | GHSA-mg83-c7gq-rv5c.java:10:38:10:48 | rawPassword | provenance | Src:MaD:46502  |
+| GHSA-mg83-c7gq-rv5c.java:17:30:17:62 | getenv(...) : String | GHSA-mg83-c7gq-rv5c.java:19:38:19:48 | rawPassword | provenance | Src:MaD:46502  |
+nodes
+| GHSA-mg83-c7gq-rv5c.java:8:30:8:62 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-mg83-c7gq-rv5c.java:10:38:10:48 | rawPassword | semmle.label | rawPassword |
+| GHSA-mg83-c7gq-rv5c.java:17:30:17:62 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-mg83-c7gq-rv5c.java:19:38:19:48 | rawPassword | semmle.label | rawPassword |
+subpaths
+#select
+| GHSA-mg83-c7gq-rv5c.java:10:38:10:48 | rawPassword | GHSA-mg83-c7gq-rv5c.java:8:30:8:62 | getenv(...) : String | GHSA-mg83-c7gq-rv5c.java:10:38:10:48 | rawPassword | GHSA-mg83-c7gq-rv5c |
+| GHSA-mg83-c7gq-rv5c.java:19:38:19:48 | rawPassword | GHSA-mg83-c7gq-rv5c.java:17:30:17:62 | getenv(...) : String | GHSA-mg83-c7gq-rv5c.java:19:38:19:48 | rawPassword | GHSA-mg83-c7gq-rv5c |

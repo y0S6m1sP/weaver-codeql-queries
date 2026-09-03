@@ -1,0 +1,12 @@
+edges
+| GHSA-jjjh-jjxp-wpff.java:12:24:12:53 | getenv(...) : String | GHSA-jjjh-jjxp-wpff.java:13:42:13:46 | input | provenance | Src:MaD:46502  |
+| GHSA-jjjh-jjxp-wpff.java:22:24:22:53 | getenv(...) : String | GHSA-jjjh-jjxp-wpff.java:23:41:23:45 | input | provenance | Src:MaD:46502  |
+nodes
+| GHSA-jjjh-jjxp-wpff.java:12:24:12:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-jjjh-jjxp-wpff.java:13:42:13:46 | input | semmle.label | input |
+| GHSA-jjjh-jjxp-wpff.java:22:24:22:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-jjjh-jjxp-wpff.java:23:41:23:45 | input | semmle.label | input |
+subpaths
+#select
+| GHSA-jjjh-jjxp-wpff.java:13:42:13:46 | input | GHSA-jjjh-jjxp-wpff.java:12:24:12:53 | getenv(...) : String | GHSA-jjjh-jjxp-wpff.java:13:42:13:46 | input | GHSA-jjjh-jjxp-wpff |
+| GHSA-jjjh-jjxp-wpff.java:23:41:23:45 | input | GHSA-jjjh-jjxp-wpff.java:22:24:22:53 | getenv(...) : String | GHSA-jjjh-jjxp-wpff.java:23:41:23:45 | input | GHSA-jjjh-jjxp-wpff |

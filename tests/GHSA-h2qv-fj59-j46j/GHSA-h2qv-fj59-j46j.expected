@@ -1,0 +1,2 @@
+| GHSA-h2qv-fj59-j46j.java:7:41:7:67 | new HAProxyMessageDecoder(...) | GHSA-h2qv-fj59-j46j |
+| GHSA-h2qv-fj59-j46j.java:14:41:14:69 | new HAProxyMessageDecoder(...) | GHSA-h2qv-fj59-j46j |

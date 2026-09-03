@@ -1,0 +1,12 @@
+edges
+| GHSA-wjpw-4j6x-6rwh.java:7:28:7:55 | getenv(...) : String | GHSA-wjpw-4j6x-6rwh.java:9:39:9:47 | uriString | provenance | Src:MaD:46502  |
+| GHSA-wjpw-4j6x-6rwh.java:16:22:16:48 | getenv(...) : String | GHSA-wjpw-4j6x-6rwh.java:17:35:17:37 | url | provenance | Src:MaD:46502  |
+nodes
+| GHSA-wjpw-4j6x-6rwh.java:7:28:7:55 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-wjpw-4j6x-6rwh.java:9:39:9:47 | uriString | semmle.label | uriString |
+| GHSA-wjpw-4j6x-6rwh.java:16:22:16:48 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-wjpw-4j6x-6rwh.java:17:35:17:37 | url | semmle.label | url |
+subpaths
+#select
+| GHSA-wjpw-4j6x-6rwh.java:9:39:9:47 | uriString | GHSA-wjpw-4j6x-6rwh.java:7:28:7:55 | getenv(...) : String | GHSA-wjpw-4j6x-6rwh.java:9:39:9:47 | uriString | GHSA-wjpw-4j6x-6rwh |
+| GHSA-wjpw-4j6x-6rwh.java:17:35:17:37 | url | GHSA-wjpw-4j6x-6rwh.java:16:22:16:48 | getenv(...) : String | GHSA-wjpw-4j6x-6rwh.java:17:35:17:37 | url | GHSA-wjpw-4j6x-6rwh |

@@ -1,0 +1,8 @@
+edges
+| GHSA-h46c-h94j-95f3.java:9:24:9:53 | getenv(...) : String | GHSA-h46c-h94j-95f3.java:11:50:11:54 | input | provenance | Src:MaD:46502  |
+nodes
+| GHSA-h46c-h94j-95f3.java:9:24:9:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-h46c-h94j-95f3.java:11:50:11:54 | input | semmle.label | input |
+subpaths
+#select
+| GHSA-h46c-h94j-95f3.java:11:50:11:54 | input | GHSA-h46c-h94j-95f3.java:9:24:9:53 | getenv(...) : String | GHSA-h46c-h94j-95f3.java:11:50:11:54 | input | GHSA-h46c-h94j-95f3 |

@@ -1,0 +1,16 @@
+edges
+| GHSA-45q3-82m4-75jr.java:10:30:10:66 | getenv(...) : String | GHSA-45q3-82m4-75jr.java:12:40:12:50 | headerValue | provenance | Src:MaD:46502  |
+| GHSA-45q3-82m4-75jr.java:20:30:20:66 | getenv(...) : String | GHSA-45q3-82m4-75jr.java:22:40:22:50 | headerValue | provenance | Src:MaD:46502  |
+| GHSA-45q3-82m4-75jr.java:29:30:29:66 | getenv(...) : String | GHSA-45q3-82m4-75jr.java:31:40:31:50 | headerValue | provenance | Src:MaD:46502  |
+nodes
+| GHSA-45q3-82m4-75jr.java:10:30:10:66 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-45q3-82m4-75jr.java:12:40:12:50 | headerValue | semmle.label | headerValue |
+| GHSA-45q3-82m4-75jr.java:20:30:20:66 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-45q3-82m4-75jr.java:22:40:22:50 | headerValue | semmle.label | headerValue |
+| GHSA-45q3-82m4-75jr.java:29:30:29:66 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-45q3-82m4-75jr.java:31:40:31:50 | headerValue | semmle.label | headerValue |
+subpaths
+#select
+| GHSA-45q3-82m4-75jr.java:12:40:12:50 | headerValue | GHSA-45q3-82m4-75jr.java:10:30:10:66 | getenv(...) : String | GHSA-45q3-82m4-75jr.java:12:40:12:50 | headerValue | GHSA-45q3-82m4-75jr |
+| GHSA-45q3-82m4-75jr.java:22:40:22:50 | headerValue | GHSA-45q3-82m4-75jr.java:20:30:20:66 | getenv(...) : String | GHSA-45q3-82m4-75jr.java:22:40:22:50 | headerValue | GHSA-45q3-82m4-75jr |
+| GHSA-45q3-82m4-75jr.java:31:40:31:50 | headerValue | GHSA-45q3-82m4-75jr.java:29:30:29:66 | getenv(...) : String | GHSA-45q3-82m4-75jr.java:31:40:31:50 | headerValue | GHSA-45q3-82m4-75jr |

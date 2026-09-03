@@ -1,0 +1,8 @@
+edges
+| GHSA-v62j-cxhh-fq22.java:12:26:12:55 | getenv(...) : String | GHSA-v62j-cxhh-fq22.java:19:32:19:38 | tainted | provenance | Src:MaD:46502  |
+nodes
+| GHSA-v62j-cxhh-fq22.java:12:26:12:55 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-v62j-cxhh-fq22.java:19:32:19:38 | tainted | semmle.label | tainted |
+subpaths
+#select
+| GHSA-v62j-cxhh-fq22.java:19:32:19:38 | tainted | GHSA-v62j-cxhh-fq22.java:12:26:12:55 | getenv(...) : String | GHSA-v62j-cxhh-fq22.java:19:32:19:38 | tainted | GHSA-v62j-cxhh-fq22 |

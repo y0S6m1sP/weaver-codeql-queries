@@ -1,0 +1,24 @@
+edges
+| GHSA-v7wg-cpwc-24m4.java:11:26:11:48 | getenv(...) : String | GHSA-v7wg-cpwc-24m4.java:12:44:12:50 | tainted | provenance | Src:MaD:46502 Sink:MaD:47037 |
+| GHSA-v7wg-cpwc-24m4.java:18:26:18:62 | getenv(...) : String | GHSA-v7wg-cpwc-24m4.java:20:29:20:35 | tainted | provenance | Src:MaD:46502  |
+| GHSA-v7wg-cpwc-24m4.java:26:26:26:59 | getenv(...) : String | GHSA-v7wg-cpwc-24m4.java:28:26:28:32 | tainted | provenance | Src:MaD:46502  |
+| GHSA-v7wg-cpwc-24m4.java:34:26:34:69 | getenv(...) : String | GHSA-v7wg-cpwc-24m4.java:36:35:36:41 | tainted | provenance | Src:MaD:46502  |
+| GHSA-v7wg-cpwc-24m4.java:42:26:42:69 | getenv(...) : String | GHSA-v7wg-cpwc-24m4.java:44:35:44:41 | tainted | provenance | Src:MaD:46502  |
+nodes
+| GHSA-v7wg-cpwc-24m4.java:11:26:11:48 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-v7wg-cpwc-24m4.java:12:44:12:50 | tainted | semmle.label | tainted |
+| GHSA-v7wg-cpwc-24m4.java:18:26:18:62 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-v7wg-cpwc-24m4.java:20:29:20:35 | tainted | semmle.label | tainted |
+| GHSA-v7wg-cpwc-24m4.java:26:26:26:59 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-v7wg-cpwc-24m4.java:28:26:28:32 | tainted | semmle.label | tainted |
+| GHSA-v7wg-cpwc-24m4.java:34:26:34:69 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-v7wg-cpwc-24m4.java:36:35:36:41 | tainted | semmle.label | tainted |
+| GHSA-v7wg-cpwc-24m4.java:42:26:42:69 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-v7wg-cpwc-24m4.java:44:35:44:41 | tainted | semmle.label | tainted |
+subpaths
+#select
+| GHSA-v7wg-cpwc-24m4.java:12:44:12:50 | tainted | GHSA-v7wg-cpwc-24m4.java:11:26:11:48 | getenv(...) : String | GHSA-v7wg-cpwc-24m4.java:12:44:12:50 | tainted | GHSA-v7wg-cpwc-24m4 |
+| GHSA-v7wg-cpwc-24m4.java:20:29:20:35 | tainted | GHSA-v7wg-cpwc-24m4.java:18:26:18:62 | getenv(...) : String | GHSA-v7wg-cpwc-24m4.java:20:29:20:35 | tainted | GHSA-v7wg-cpwc-24m4 |
+| GHSA-v7wg-cpwc-24m4.java:28:26:28:32 | tainted | GHSA-v7wg-cpwc-24m4.java:26:26:26:59 | getenv(...) : String | GHSA-v7wg-cpwc-24m4.java:28:26:28:32 | tainted | GHSA-v7wg-cpwc-24m4 |
+| GHSA-v7wg-cpwc-24m4.java:36:35:36:41 | tainted | GHSA-v7wg-cpwc-24m4.java:34:26:34:69 | getenv(...) : String | GHSA-v7wg-cpwc-24m4.java:36:35:36:41 | tainted | GHSA-v7wg-cpwc-24m4 |
+| GHSA-v7wg-cpwc-24m4.java:44:35:44:41 | tainted | GHSA-v7wg-cpwc-24m4.java:42:26:42:69 | getenv(...) : String | GHSA-v7wg-cpwc-24m4.java:44:35:44:41 | tainted | GHSA-v7wg-cpwc-24m4 |

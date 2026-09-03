@@ -1,0 +1,12 @@
+edges
+| GHSA-h376-j262-vhq6.java:9:25:9:54 | getenv(...) : String | GHSA-h376-j262-vhq6.java:10:51:10:56 | driver | provenance | Src:MaD:46502  |
+| GHSA-h376-j262-vhq6.java:17:22:17:51 | getenv(...) : String | GHSA-h376-j262-vhq6.java:18:68:18:70 | url | provenance | Src:MaD:46502  |
+nodes
+| GHSA-h376-j262-vhq6.java:9:25:9:54 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-h376-j262-vhq6.java:10:51:10:56 | driver | semmle.label | driver |
+| GHSA-h376-j262-vhq6.java:17:22:17:51 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-h376-j262-vhq6.java:18:68:18:70 | url | semmle.label | url |
+subpaths
+#select
+| GHSA-h376-j262-vhq6.java:10:51:10:56 | driver | GHSA-h376-j262-vhq6.java:9:25:9:54 | getenv(...) : String | GHSA-h376-j262-vhq6.java:10:51:10:56 | driver | GHSA-h376-j262-vhq6 |
+| GHSA-h376-j262-vhq6.java:18:68:18:70 | url | GHSA-h376-j262-vhq6.java:17:22:17:51 | getenv(...) : String | GHSA-h376-j262-vhq6.java:18:68:18:70 | url | GHSA-h376-j262-vhq6 |

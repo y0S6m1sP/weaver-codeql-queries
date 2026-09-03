@@ -1,0 +1,18 @@
+edges
+| GHSA-hr8g-6v94-x4m9.java:8:24:8:50 | getenv(...) : String | GHSA-hr8g-6v94-x4m9.java:10:29:10:33 | input : String | provenance | Src:MaD:46502  |
+| GHSA-hr8g-6v94-x4m9.java:10:29:10:33 | input : String | GHSA-hr8g-6v94-x4m9.java:10:29:10:44 | getBytes(...) | provenance | MaD:46551 |
+| GHSA-hr8g-6v94-x4m9.java:16:24:16:49 | getenv(...) : String | GHSA-hr8g-6v94-x4m9.java:17:53:17:57 | input : String | provenance | Src:MaD:46502  |
+| GHSA-hr8g-6v94-x4m9.java:17:35:17:58 | new X500Principal(...) : X500Principal | GHSA-hr8g-6v94-x4m9.java:19:28:19:36 | principal | provenance |  |
+| GHSA-hr8g-6v94-x4m9.java:17:53:17:57 | input : String | GHSA-hr8g-6v94-x4m9.java:17:35:17:58 | new X500Principal(...) : X500Principal | provenance | Config |
+nodes
+| GHSA-hr8g-6v94-x4m9.java:8:24:8:50 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-hr8g-6v94-x4m9.java:10:29:10:33 | input : String | semmle.label | input : String |
+| GHSA-hr8g-6v94-x4m9.java:10:29:10:44 | getBytes(...) | semmle.label | getBytes(...) |
+| GHSA-hr8g-6v94-x4m9.java:16:24:16:49 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-hr8g-6v94-x4m9.java:17:35:17:58 | new X500Principal(...) : X500Principal | semmle.label | new X500Principal(...) : X500Principal |
+| GHSA-hr8g-6v94-x4m9.java:17:53:17:57 | input : String | semmle.label | input : String |
+| GHSA-hr8g-6v94-x4m9.java:19:28:19:36 | principal | semmle.label | principal |
+subpaths
+#select
+| GHSA-hr8g-6v94-x4m9.java:10:29:10:44 | getBytes(...) | GHSA-hr8g-6v94-x4m9.java:8:24:8:50 | getenv(...) : String | GHSA-hr8g-6v94-x4m9.java:10:29:10:44 | getBytes(...) | GHSA-hr8g-6v94-x4m9 |
+| GHSA-hr8g-6v94-x4m9.java:19:28:19:36 | principal | GHSA-hr8g-6v94-x4m9.java:16:24:16:49 | getenv(...) : String | GHSA-hr8g-6v94-x4m9.java:19:28:19:36 | principal | GHSA-hr8g-6v94-x4m9 |

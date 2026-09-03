@@ -1,0 +1,12 @@
+edges
+| GHSA-wxr5-93ph-8wr9.java:8:23:8:52 | getenv(...) : String | GHSA-wxr5-93ph-8wr9.java:9:48:9:51 | path | provenance | Src:MaD:46502  |
+| GHSA-wxr5-93ph-8wr9.java:15:23:15:52 | getenv(...) : String | GHSA-wxr5-93ph-8wr9.java:17:40:17:43 | path | provenance | Src:MaD:46502  |
+nodes
+| GHSA-wxr5-93ph-8wr9.java:8:23:8:52 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-wxr5-93ph-8wr9.java:9:48:9:51 | path | semmle.label | path |
+| GHSA-wxr5-93ph-8wr9.java:15:23:15:52 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-wxr5-93ph-8wr9.java:17:40:17:43 | path | semmle.label | path |
+subpaths
+#select
+| GHSA-wxr5-93ph-8wr9.java:9:48:9:51 | path | GHSA-wxr5-93ph-8wr9.java:8:23:8:52 | getenv(...) : String | GHSA-wxr5-93ph-8wr9.java:9:48:9:51 | path | GHSA-wxr5-93ph-8wr9 |
+| GHSA-wxr5-93ph-8wr9.java:17:40:17:43 | path | GHSA-wxr5-93ph-8wr9.java:15:23:15:52 | getenv(...) : String | GHSA-wxr5-93ph-8wr9.java:17:40:17:43 | path | GHSA-wxr5-93ph-8wr9 |

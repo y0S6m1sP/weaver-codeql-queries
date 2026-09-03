@@ -1,0 +1,2 @@
+| GHSA-fx2c-96vj-985v.java:7:41:7:67 | new HAProxyMessageDecoder(...) | GHSA-fx2c-96vj-985v |
+| GHSA-fx2c-96vj-985v.java:14:41:14:69 | new HAProxyMessageDecoder(...) | GHSA-fx2c-96vj-985v |

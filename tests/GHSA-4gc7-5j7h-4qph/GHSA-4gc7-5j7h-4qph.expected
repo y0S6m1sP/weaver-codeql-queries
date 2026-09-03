@@ -1,0 +1,2 @@
+| GHSA-4gc7-5j7h-4qph.java:14:9:14:56 | setDisallowedFields(...) | GHSA-4gc7-5j7h-4qph |
+| GHSA-4gc7-5j7h-4qph.java:21:9:21:48 | setAllowedFields(...) | GHSA-4gc7-5j7h-4qph |

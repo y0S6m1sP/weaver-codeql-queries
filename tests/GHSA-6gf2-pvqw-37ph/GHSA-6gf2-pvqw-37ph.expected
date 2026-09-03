@@ -1,0 +1,8 @@
+edges
+| GHSA-6gf2-pvqw-37ph.java:7:24:7:53 | getenv(...) : String | GHSA-6gf2-pvqw-37ph.java:8:55:8:59 | input | provenance | Src:MaD:46502  |
+nodes
+| GHSA-6gf2-pvqw-37ph.java:7:24:7:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-6gf2-pvqw-37ph.java:8:55:8:59 | input | semmle.label | input |
+subpaths
+#select
+| GHSA-6gf2-pvqw-37ph.java:8:55:8:59 | input | GHSA-6gf2-pvqw-37ph.java:7:24:7:53 | getenv(...) : String | GHSA-6gf2-pvqw-37ph.java:8:55:8:59 | input | GHSA-6gf2-pvqw-37ph |

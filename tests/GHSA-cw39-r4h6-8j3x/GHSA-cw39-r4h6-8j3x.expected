@@ -1,0 +1,23 @@
+edges
+| GHSA-cw39-r4h6-8j3x.java:10:24:10:53 | getenv(...) : String | GHSA-cw39-r4h6-8j3x.java:11:24:11:28 | input : String | provenance | Src:MaD:46502  |
+| GHSA-cw39-r4h6-8j3x.java:11:24:11:28 | input : String | GHSA-cw39-r4h6-8j3x.java:11:24:11:39 | getBytes(...) : byte[] | provenance | MaD:46551 |
+| GHSA-cw39-r4h6-8j3x.java:11:24:11:39 | getBytes(...) : byte[] | GHSA-cw39-r4h6-8j3x.java:12:67:12:97 | new ByteArrayInputStream(...) | provenance | inputStreamWrapper |
+| GHSA-cw39-r4h6-8j3x.java:11:24:11:39 | getBytes(...) : byte[] | GHSA-cw39-r4h6-8j3x.java:12:92:12:96 | bytes : byte[] | provenance |  |
+| GHSA-cw39-r4h6-8j3x.java:12:92:12:96 | bytes : byte[] | GHSA-cw39-r4h6-8j3x.java:12:67:12:97 | new ByteArrayInputStream(...) | provenance | MaD:46393 |
+| GHSA-cw39-r4h6-8j3x.java:19:24:19:53 | getenv(...) : String | GHSA-cw39-r4h6-8j3x.java:20:24:20:28 | input : String | provenance | Src:MaD:46502  |
+| GHSA-cw39-r4h6-8j3x.java:20:24:20:28 | input : String | GHSA-cw39-r4h6-8j3x.java:20:24:20:39 | getBytes(...) : byte[] | provenance | MaD:46551 |
+| GHSA-cw39-r4h6-8j3x.java:20:24:20:39 | getBytes(...) : byte[] | GHSA-cw39-r4h6-8j3x.java:21:67:21:71 | bytes | provenance |  |
+nodes
+| GHSA-cw39-r4h6-8j3x.java:10:24:10:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-cw39-r4h6-8j3x.java:11:24:11:28 | input : String | semmle.label | input : String |
+| GHSA-cw39-r4h6-8j3x.java:11:24:11:39 | getBytes(...) : byte[] | semmle.label | getBytes(...) : byte[] |
+| GHSA-cw39-r4h6-8j3x.java:12:67:12:97 | new ByteArrayInputStream(...) | semmle.label | new ByteArrayInputStream(...) |
+| GHSA-cw39-r4h6-8j3x.java:12:92:12:96 | bytes : byte[] | semmle.label | bytes : byte[] |
+| GHSA-cw39-r4h6-8j3x.java:19:24:19:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-cw39-r4h6-8j3x.java:20:24:20:28 | input : String | semmle.label | input : String |
+| GHSA-cw39-r4h6-8j3x.java:20:24:20:39 | getBytes(...) : byte[] | semmle.label | getBytes(...) : byte[] |
+| GHSA-cw39-r4h6-8j3x.java:21:67:21:71 | bytes | semmle.label | bytes |
+subpaths
+#select
+| GHSA-cw39-r4h6-8j3x.java:12:67:12:97 | new ByteArrayInputStream(...) | GHSA-cw39-r4h6-8j3x.java:10:24:10:53 | getenv(...) : String | GHSA-cw39-r4h6-8j3x.java:12:67:12:97 | new ByteArrayInputStream(...) | GHSA-cw39-r4h6-8j3x |
+| GHSA-cw39-r4h6-8j3x.java:21:67:21:71 | bytes | GHSA-cw39-r4h6-8j3x.java:19:24:19:53 | getenv(...) : String | GHSA-cw39-r4h6-8j3x.java:21:67:21:71 | bytes | GHSA-cw39-r4h6-8j3x |

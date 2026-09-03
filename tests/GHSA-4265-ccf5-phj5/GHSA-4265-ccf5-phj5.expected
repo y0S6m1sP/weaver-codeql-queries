@@ -1,0 +1,15 @@
+edges
+| GHSA-4265-ccf5-phj5.java:10:24:10:53 | getenv(...) : String | GHSA-4265-ccf5-phj5.java:11:24:11:28 | input : String | provenance | Src:MaD:46502  |
+| GHSA-4265-ccf5-phj5.java:11:24:11:28 | input : String | GHSA-4265-ccf5-phj5.java:11:24:11:39 | getBytes(...) : byte[] | provenance | MaD:46551 |
+| GHSA-4265-ccf5-phj5.java:11:24:11:39 | getBytes(...) : byte[] | GHSA-4265-ccf5-phj5.java:12:76:12:106 | new ByteArrayInputStream(...) | provenance | inputStreamWrapper |
+| GHSA-4265-ccf5-phj5.java:11:24:11:39 | getBytes(...) : byte[] | GHSA-4265-ccf5-phj5.java:12:101:12:105 | bytes : byte[] | provenance |  |
+| GHSA-4265-ccf5-phj5.java:12:101:12:105 | bytes : byte[] | GHSA-4265-ccf5-phj5.java:12:76:12:106 | new ByteArrayInputStream(...) | provenance | MaD:46393 |
+nodes
+| GHSA-4265-ccf5-phj5.java:10:24:10:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-4265-ccf5-phj5.java:11:24:11:28 | input : String | semmle.label | input : String |
+| GHSA-4265-ccf5-phj5.java:11:24:11:39 | getBytes(...) : byte[] | semmle.label | getBytes(...) : byte[] |
+| GHSA-4265-ccf5-phj5.java:12:76:12:106 | new ByteArrayInputStream(...) | semmle.label | new ByteArrayInputStream(...) |
+| GHSA-4265-ccf5-phj5.java:12:101:12:105 | bytes : byte[] | semmle.label | bytes : byte[] |
+subpaths
+#select
+| GHSA-4265-ccf5-phj5.java:12:76:12:106 | new ByteArrayInputStream(...) | GHSA-4265-ccf5-phj5.java:10:24:10:53 | getenv(...) : String | GHSA-4265-ccf5-phj5.java:12:76:12:106 | new ByteArrayInputStream(...) | GHSA-4265-ccf5-phj5 |

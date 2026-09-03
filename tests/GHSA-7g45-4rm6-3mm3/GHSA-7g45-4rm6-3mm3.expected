@@ -1,0 +1,2 @@
+| GHSA-7g45-4rm6-3mm3.java:8:41:8:73 | new FileBackedOutputStream(...) | GHSA-7g45-4rm6-3mm3 |
+| GHSA-7g45-4rm6-3mm3.java:15:41:15:79 | new FileBackedOutputStream(...) | GHSA-7g45-4rm6-3mm3 |

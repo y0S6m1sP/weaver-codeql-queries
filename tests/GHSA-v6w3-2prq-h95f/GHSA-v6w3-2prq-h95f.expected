@@ -1,0 +1,16 @@
+edges
+| GHSA-v6w3-2prq-h95f.java:11:23:11:52 | getenv(...) : String | GHSA-v6w3-2prq-h95f.java:13:55:13:58 | expr | provenance | Src:MaD:46502  |
+| GHSA-v6w3-2prq-h95f.java:19:23:19:59 | getenv(...) : String | GHSA-v6w3-2prq-h95f.java:21:56:21:59 | expr | provenance | Src:MaD:46502  |
+| GHSA-v6w3-2prq-h95f.java:27:23:27:52 | getenv(...) : String | GHSA-v6w3-2prq-h95f.java:29:31:29:34 | expr | provenance | Src:MaD:46502  |
+nodes
+| GHSA-v6w3-2prq-h95f.java:11:23:11:52 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-v6w3-2prq-h95f.java:13:55:13:58 | expr | semmle.label | expr |
+| GHSA-v6w3-2prq-h95f.java:19:23:19:59 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-v6w3-2prq-h95f.java:21:56:21:59 | expr | semmle.label | expr |
+| GHSA-v6w3-2prq-h95f.java:27:23:27:52 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-v6w3-2prq-h95f.java:29:31:29:34 | expr | semmle.label | expr |
+subpaths
+#select
+| GHSA-v6w3-2prq-h95f.java:13:55:13:58 | expr | GHSA-v6w3-2prq-h95f.java:11:23:11:52 | getenv(...) : String | GHSA-v6w3-2prq-h95f.java:13:55:13:58 | expr | GHSA-v6w3-2prq-h95f |
+| GHSA-v6w3-2prq-h95f.java:21:56:21:59 | expr | GHSA-v6w3-2prq-h95f.java:19:23:19:59 | getenv(...) : String | GHSA-v6w3-2prq-h95f.java:21:56:21:59 | expr | GHSA-v6w3-2prq-h95f |
+| GHSA-v6w3-2prq-h95f.java:29:31:29:34 | expr | GHSA-v6w3-2prq-h95f.java:27:23:27:52 | getenv(...) : String | GHSA-v6w3-2prq-h95f.java:29:31:29:34 | expr | GHSA-v6w3-2prq-h95f |

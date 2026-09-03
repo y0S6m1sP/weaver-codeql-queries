@@ -1,0 +1,28 @@
+edges
+| GHSA-2x2g-32r7-p4x8.java:13:24:13:53 | getenv(...) : String | GHSA-2x2g-32r7-p4x8.java:15:43:15:47 | value : String | provenance | Src:MaD:46502  |
+| GHSA-2x2g-32r7-p4x8.java:15:9:15:13 | props [post update] : Properties [<map.value>] : String | GHSA-2x2g-32r7-p4x8.java:16:70:16:74 | props | provenance |  |
+| GHSA-2x2g-32r7-p4x8.java:15:43:15:47 | value : String | GHSA-2x2g-32r7-p4x8.java:15:9:15:13 | props [post update] : Properties [<map.value>] : String | provenance | MaD:47838 |
+| GHSA-2x2g-32r7-p4x8.java:23:24:23:53 | getenv(...) : String | GHSA-2x2g-32r7-p4x8.java:25:36:25:40 | value : String | provenance | Src:MaD:46502  |
+| GHSA-2x2g-32r7-p4x8.java:25:9:25:14 | config [post update] : HashMap [<map.value>] : String | GHSA-2x2g-32r7-p4x8.java:26:70:26:75 | config | provenance |  |
+| GHSA-2x2g-32r7-p4x8.java:25:36:25:40 | value : String | GHSA-2x2g-32r7-p4x8.java:25:9:25:14 | config [post update] : HashMap [<map.value>] : String | provenance | MaD:47752 |
+| GHSA-2x2g-32r7-p4x8.java:33:24:33:53 | getenv(...) : String | GHSA-2x2g-32r7-p4x8.java:35:43:35:47 | value : String | provenance | Src:MaD:46502  |
+| GHSA-2x2g-32r7-p4x8.java:35:9:35:13 | props [post update] : Properties [<map.value>] : String | GHSA-2x2g-32r7-p4x8.java:36:49:36:53 | props | provenance |  |
+| GHSA-2x2g-32r7-p4x8.java:35:43:35:47 | value : String | GHSA-2x2g-32r7-p4x8.java:35:9:35:13 | props [post update] : Properties [<map.value>] : String | provenance | MaD:47838 |
+nodes
+| GHSA-2x2g-32r7-p4x8.java:13:24:13:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-2x2g-32r7-p4x8.java:15:9:15:13 | props [post update] : Properties [<map.value>] : String | semmle.label | props [post update] : Properties [<map.value>] : String |
+| GHSA-2x2g-32r7-p4x8.java:15:43:15:47 | value : String | semmle.label | value : String |
+| GHSA-2x2g-32r7-p4x8.java:16:70:16:74 | props | semmle.label | props |
+| GHSA-2x2g-32r7-p4x8.java:23:24:23:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-2x2g-32r7-p4x8.java:25:9:25:14 | config [post update] : HashMap [<map.value>] : String | semmle.label | config [post update] : HashMap [<map.value>] : String |
+| GHSA-2x2g-32r7-p4x8.java:25:36:25:40 | value : String | semmle.label | value : String |
+| GHSA-2x2g-32r7-p4x8.java:26:70:26:75 | config | semmle.label | config |
+| GHSA-2x2g-32r7-p4x8.java:33:24:33:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-2x2g-32r7-p4x8.java:35:9:35:13 | props [post update] : Properties [<map.value>] : String | semmle.label | props [post update] : Properties [<map.value>] : String |
+| GHSA-2x2g-32r7-p4x8.java:35:43:35:47 | value : String | semmle.label | value : String |
+| GHSA-2x2g-32r7-p4x8.java:36:49:36:53 | props | semmle.label | props |
+subpaths
+#select
+| GHSA-2x2g-32r7-p4x8.java:16:70:16:74 | props | GHSA-2x2g-32r7-p4x8.java:13:24:13:53 | getenv(...) : String | GHSA-2x2g-32r7-p4x8.java:16:70:16:74 | props | GHSA-2x2g-32r7-p4x8 |
+| GHSA-2x2g-32r7-p4x8.java:26:70:26:75 | config | GHSA-2x2g-32r7-p4x8.java:23:24:23:53 | getenv(...) : String | GHSA-2x2g-32r7-p4x8.java:26:70:26:75 | config | GHSA-2x2g-32r7-p4x8 |
+| GHSA-2x2g-32r7-p4x8.java:36:49:36:53 | props | GHSA-2x2g-32r7-p4x8.java:33:24:33:53 | getenv(...) : String | GHSA-2x2g-32r7-p4x8.java:36:49:36:53 | props | GHSA-2x2g-32r7-p4x8 |

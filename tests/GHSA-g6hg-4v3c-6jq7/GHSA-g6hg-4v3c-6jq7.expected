@@ -1,0 +1,12 @@
+edges
+| GHSA-g6hg-4v3c-6jq7.java:10:26:10:55 | getenv(...) : String | GHSA-g6hg-4v3c-6jq7.java:11:29:11:35 | pattern | provenance | Src:MaD:46502  |
+| GHSA-g6hg-4v3c-6jq7.java:17:26:17:55 | getenv(...) : String | GHSA-g6hg-4v3c-6jq7.java:18:35:18:41 | pattern | provenance | Src:MaD:46502  |
+nodes
+| GHSA-g6hg-4v3c-6jq7.java:10:26:10:55 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-g6hg-4v3c-6jq7.java:11:29:11:35 | pattern | semmle.label | pattern |
+| GHSA-g6hg-4v3c-6jq7.java:17:26:17:55 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-g6hg-4v3c-6jq7.java:18:35:18:41 | pattern | semmle.label | pattern |
+subpaths
+#select
+| GHSA-g6hg-4v3c-6jq7.java:11:29:11:35 | pattern | GHSA-g6hg-4v3c-6jq7.java:10:26:10:55 | getenv(...) : String | GHSA-g6hg-4v3c-6jq7.java:11:29:11:35 | pattern | GHSA-g6hg-4v3c-6jq7 |
+| GHSA-g6hg-4v3c-6jq7.java:18:35:18:41 | pattern | GHSA-g6hg-4v3c-6jq7.java:17:26:17:55 | getenv(...) : String | GHSA-g6hg-4v3c-6jq7.java:18:35:18:41 | pattern | GHSA-g6hg-4v3c-6jq7 |

@@ -1,0 +1,12 @@
+edges
+| GHSA-2wrp-6fg6-hmc5.java:8:22:8:48 | getenv(...) : String | GHSA-2wrp-6fg6-hmc5.java:9:44:9:46 | url | provenance | Src:MaD:46502  |
+| GHSA-2wrp-6fg6-hmc5.java:15:22:15:39 | nextLine(...) : String | GHSA-2wrp-6fg6-hmc5.java:16:42:16:44 | url | provenance |  |
+nodes
+| GHSA-2wrp-6fg6-hmc5.java:8:22:8:48 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-2wrp-6fg6-hmc5.java:9:44:9:46 | url | semmle.label | url |
+| GHSA-2wrp-6fg6-hmc5.java:15:22:15:39 | nextLine(...) : String | semmle.label | nextLine(...) : String |
+| GHSA-2wrp-6fg6-hmc5.java:16:42:16:44 | url | semmle.label | url |
+subpaths
+#select
+| GHSA-2wrp-6fg6-hmc5.java:9:44:9:46 | url | GHSA-2wrp-6fg6-hmc5.java:8:22:8:48 | getenv(...) : String | GHSA-2wrp-6fg6-hmc5.java:9:44:9:46 | url | GHSA-2wrp-6fg6-hmc5 |
+| GHSA-2wrp-6fg6-hmc5.java:16:42:16:44 | url | GHSA-2wrp-6fg6-hmc5.java:15:22:15:39 | nextLine(...) : String | GHSA-2wrp-6fg6-hmc5.java:16:42:16:44 | url | GHSA-2wrp-6fg6-hmc5 |

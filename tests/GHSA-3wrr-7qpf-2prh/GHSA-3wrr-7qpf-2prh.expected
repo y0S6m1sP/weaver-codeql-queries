@@ -1,0 +1,21 @@
+edges
+| GHSA-3wrr-7qpf-2prh.java:10:24:10:53 | getenv(...) : String | GHSA-3wrr-7qpf-2prh.java:12:41:12:45 | input : String | provenance | Src:MaD:46502  |
+| GHSA-3wrr-7qpf-2prh.java:12:25:12:46 | readTree(...) : JsonNode | GHSA-3wrr-7qpf-2prh.java:13:28:13:31 | node | provenance |  |
+| GHSA-3wrr-7qpf-2prh.java:12:41:12:45 | input : String | GHSA-3wrr-7qpf-2prh.java:12:25:12:46 | readTree(...) : JsonNode | provenance | Config |
+| GHSA-3wrr-7qpf-2prh.java:19:24:19:53 | getenv(...) : String | GHSA-3wrr-7qpf-2prh.java:21:42:21:46 | input : String | provenance | Src:MaD:46502  |
+| GHSA-3wrr-7qpf-2prh.java:21:25:21:63 | readValue(...) : JsonNode | GHSA-3wrr-7qpf-2prh.java:22:27:22:30 | node | provenance |  |
+| GHSA-3wrr-7qpf-2prh.java:21:42:21:46 | input : String | GHSA-3wrr-7qpf-2prh.java:21:25:21:63 | readValue(...) : JsonNode | provenance | Config |
+| GHSA-3wrr-7qpf-2prh.java:21:42:21:46 | input : String | GHSA-3wrr-7qpf-2prh.java:21:25:21:63 | readValue(...) : JsonNode | provenance | TaintPreservingCallable |
+nodes
+| GHSA-3wrr-7qpf-2prh.java:10:24:10:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-3wrr-7qpf-2prh.java:12:25:12:46 | readTree(...) : JsonNode | semmle.label | readTree(...) : JsonNode |
+| GHSA-3wrr-7qpf-2prh.java:12:41:12:45 | input : String | semmle.label | input : String |
+| GHSA-3wrr-7qpf-2prh.java:13:28:13:31 | node | semmle.label | node |
+| GHSA-3wrr-7qpf-2prh.java:19:24:19:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-3wrr-7qpf-2prh.java:21:25:21:63 | readValue(...) : JsonNode | semmle.label | readValue(...) : JsonNode |
+| GHSA-3wrr-7qpf-2prh.java:21:42:21:46 | input : String | semmle.label | input : String |
+| GHSA-3wrr-7qpf-2prh.java:22:27:22:30 | node | semmle.label | node |
+subpaths
+#select
+| GHSA-3wrr-7qpf-2prh.java:13:28:13:31 | node | GHSA-3wrr-7qpf-2prh.java:10:24:10:53 | getenv(...) : String | GHSA-3wrr-7qpf-2prh.java:13:28:13:31 | node | GHSA-3wrr-7qpf-2prh |
+| GHSA-3wrr-7qpf-2prh.java:22:27:22:30 | node | GHSA-3wrr-7qpf-2prh.java:19:24:19:53 | getenv(...) : String | GHSA-3wrr-7qpf-2prh.java:22:27:22:30 | node | GHSA-3wrr-7qpf-2prh |

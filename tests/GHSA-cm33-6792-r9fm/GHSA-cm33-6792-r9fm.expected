@@ -1,0 +1,12 @@
+edges
+| GHSA-cm33-6792-r9fm.java:8:27:8:59 | getenv(...) : String | GHSA-cm33-6792-r9fm.java:9:62:9:69 | hostname | provenance | Src:MaD:46502  |
+| GHSA-cm33-6792-r9fm.java:16:27:16:59 | getenv(...) : String | GHSA-cm33-6792-r9fm.java:17:62:17:69 | hostname | provenance | Src:MaD:46502  |
+nodes
+| GHSA-cm33-6792-r9fm.java:8:27:8:59 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-cm33-6792-r9fm.java:9:62:9:69 | hostname | semmle.label | hostname |
+| GHSA-cm33-6792-r9fm.java:16:27:16:59 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-cm33-6792-r9fm.java:17:62:17:69 | hostname | semmle.label | hostname |
+subpaths
+#select
+| GHSA-cm33-6792-r9fm.java:9:62:9:69 | hostname | GHSA-cm33-6792-r9fm.java:8:27:8:59 | getenv(...) : String | GHSA-cm33-6792-r9fm.java:9:62:9:69 | hostname | GHSA-cm33-6792-r9fm |
+| GHSA-cm33-6792-r9fm.java:17:62:17:69 | hostname | GHSA-cm33-6792-r9fm.java:16:27:16:59 | getenv(...) : String | GHSA-cm33-6792-r9fm.java:17:62:17:69 | hostname | GHSA-cm33-6792-r9fm |

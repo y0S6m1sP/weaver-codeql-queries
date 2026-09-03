@@ -1,0 +1,2 @@
+| GHSA-562r-vg33-8x8h.java:10:9:10:33 | setBinaryStream(...) | GHSA-562r-vg33-8x8h |
+| GHSA-562r-vg33-8x8h.java:16:9:16:40 | setCharacterStream(...) | GHSA-562r-vg33-8x8h |

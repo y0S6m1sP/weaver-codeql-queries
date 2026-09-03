@@ -1,0 +1,2 @@
+| GHSA-cc37-9q2j-3hfv.java:7:41:7:67 | new HAProxyMessageDecoder(...) | GHSA-cc37-9q2j-3hfv |
+| GHSA-cc37-9q2j-3hfv.java:14:41:14:69 | new HAProxyMessageDecoder(...) | GHSA-cc37-9q2j-3hfv |

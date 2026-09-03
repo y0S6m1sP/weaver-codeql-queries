@@ -1,0 +1,15 @@
+edges
+| GHSA-78wr-2p64-hpwj.java:11:26:11:50 | getenv(...) : String | GHSA-78wr-2p64-hpwj.java:12:51:12:57 | tainted : String | provenance | Src:MaD:46502  |
+| GHSA-78wr-2p64-hpwj.java:12:26:12:69 | new ByteArrayInputStream(...) : ByteArrayInputStream | GHSA-78wr-2p64-hpwj.java:13:36:13:37 | in | provenance |  |
+| GHSA-78wr-2p64-hpwj.java:12:51:12:57 | tainted : String | GHSA-78wr-2p64-hpwj.java:12:51:12:68 | getBytes(...) : byte[] | provenance | MaD:46551 |
+| GHSA-78wr-2p64-hpwj.java:12:51:12:68 | getBytes(...) : byte[] | GHSA-78wr-2p64-hpwj.java:12:26:12:69 | new ByteArrayInputStream(...) : ByteArrayInputStream | provenance | MaD:46393 |
+| GHSA-78wr-2p64-hpwj.java:12:51:12:68 | getBytes(...) : byte[] | GHSA-78wr-2p64-hpwj.java:13:36:13:37 | in | provenance | inputStreamWrapper |
+nodes
+| GHSA-78wr-2p64-hpwj.java:11:26:11:50 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-78wr-2p64-hpwj.java:12:26:12:69 | new ByteArrayInputStream(...) : ByteArrayInputStream | semmle.label | new ByteArrayInputStream(...) : ByteArrayInputStream |
+| GHSA-78wr-2p64-hpwj.java:12:51:12:57 | tainted : String | semmle.label | tainted : String |
+| GHSA-78wr-2p64-hpwj.java:12:51:12:68 | getBytes(...) : byte[] | semmle.label | getBytes(...) : byte[] |
+| GHSA-78wr-2p64-hpwj.java:13:36:13:37 | in | semmle.label | in |
+subpaths
+#select
+| GHSA-78wr-2p64-hpwj.java:13:36:13:37 | in | GHSA-78wr-2p64-hpwj.java:11:26:11:50 | getenv(...) : String | GHSA-78wr-2p64-hpwj.java:13:36:13:37 | in | GHSA-78wr-2p64-hpwj |

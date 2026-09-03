@@ -1,0 +1,2 @@
+| GHSA-hvcg-qmg6-jm4c.java:10:38:10:61 | new HttpRequestDecoder(...) | GHSA-hvcg-qmg6-jm4c |
+| GHSA-hvcg-qmg6-jm4c.java:17:33:17:53 | new HttpServerCodec(...) | GHSA-hvcg-qmg6-jm4c |

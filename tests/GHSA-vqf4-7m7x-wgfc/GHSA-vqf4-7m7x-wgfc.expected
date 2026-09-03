@@ -1,0 +1,20 @@
+edges
+| GHSA-vqf4-7m7x-wgfc.java:10:24:10:55 | getenv(...) : String | GHSA-vqf4-7m7x-wgfc.java:11:22:11:26 | input : String | provenance | Src:MaD:46502  |
+| GHSA-vqf4-7m7x-wgfc.java:11:22:11:26 | input : String | GHSA-vqf4-7m7x-wgfc.java:11:22:11:37 | getBytes(...) : byte[] | provenance | MaD:46551 |
+| GHSA-vqf4-7m7x-wgfc.java:11:22:11:37 | getBytes(...) : byte[] | GHSA-vqf4-7m7x-wgfc.java:16:47:16:49 | src | provenance |  |
+| GHSA-vqf4-7m7x-wgfc.java:23:24:23:55 | getenv(...) : String | GHSA-vqf4-7m7x-wgfc.java:24:22:24:26 | input : String | provenance | Src:MaD:46502  |
+| GHSA-vqf4-7m7x-wgfc.java:24:22:24:26 | input : String | GHSA-vqf4-7m7x-wgfc.java:24:22:24:37 | getBytes(...) : byte[] | provenance | MaD:46551 |
+| GHSA-vqf4-7m7x-wgfc.java:24:22:24:37 | getBytes(...) : byte[] | GHSA-vqf4-7m7x-wgfc.java:29:47:29:49 | src | provenance |  |
+nodes
+| GHSA-vqf4-7m7x-wgfc.java:10:24:10:55 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-vqf4-7m7x-wgfc.java:11:22:11:26 | input : String | semmle.label | input : String |
+| GHSA-vqf4-7m7x-wgfc.java:11:22:11:37 | getBytes(...) : byte[] | semmle.label | getBytes(...) : byte[] |
+| GHSA-vqf4-7m7x-wgfc.java:16:47:16:49 | src | semmle.label | src |
+| GHSA-vqf4-7m7x-wgfc.java:23:24:23:55 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-vqf4-7m7x-wgfc.java:24:22:24:26 | input : String | semmle.label | input : String |
+| GHSA-vqf4-7m7x-wgfc.java:24:22:24:37 | getBytes(...) : byte[] | semmle.label | getBytes(...) : byte[] |
+| GHSA-vqf4-7m7x-wgfc.java:29:47:29:49 | src | semmle.label | src |
+subpaths
+#select
+| GHSA-vqf4-7m7x-wgfc.java:16:47:16:49 | src | GHSA-vqf4-7m7x-wgfc.java:10:24:10:55 | getenv(...) : String | GHSA-vqf4-7m7x-wgfc.java:16:47:16:49 | src | GHSA-vqf4-7m7x-wgfc |
+| GHSA-vqf4-7m7x-wgfc.java:29:47:29:49 | src | GHSA-vqf4-7m7x-wgfc.java:23:24:23:55 | getenv(...) : String | GHSA-vqf4-7m7x-wgfc.java:29:47:29:49 | src | GHSA-vqf4-7m7x-wgfc |

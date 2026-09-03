@@ -1,0 +1,20 @@
+edges
+| GHSA-g5ww-5jh7-63cx.java:9:24:9:51 | getenv(...) : String | GHSA-g5ww-5jh7-63cx.java:10:51:10:55 | input : String | provenance | Src:MaD:46502  |
+| GHSA-g5ww-5jh7-63cx.java:10:51:10:55 | input : String | GHSA-g5ww-5jh7-63cx.java:10:51:10:66 | getBytes(...) | provenance | MaD:46551 |
+| GHSA-g5ww-5jh7-63cx.java:17:24:17:50 | getenv(...) : String | GHSA-g5ww-5jh7-63cx.java:19:26:19:30 | input | provenance | Src:MaD:46502  |
+| GHSA-g5ww-5jh7-63cx.java:26:24:26:51 | getenv(...) : String | GHSA-g5ww-5jh7-63cx.java:27:64:27:68 | input : String | provenance | Src:MaD:46502  |
+| GHSA-g5ww-5jh7-63cx.java:27:64:27:68 | input : String | GHSA-g5ww-5jh7-63cx.java:27:64:27:79 | getBytes(...) | provenance | MaD:46551 |
+nodes
+| GHSA-g5ww-5jh7-63cx.java:9:24:9:51 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-g5ww-5jh7-63cx.java:10:51:10:55 | input : String | semmle.label | input : String |
+| GHSA-g5ww-5jh7-63cx.java:10:51:10:66 | getBytes(...) | semmle.label | getBytes(...) |
+| GHSA-g5ww-5jh7-63cx.java:17:24:17:50 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-g5ww-5jh7-63cx.java:19:26:19:30 | input | semmle.label | input |
+| GHSA-g5ww-5jh7-63cx.java:26:24:26:51 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-g5ww-5jh7-63cx.java:27:64:27:68 | input : String | semmle.label | input : String |
+| GHSA-g5ww-5jh7-63cx.java:27:64:27:79 | getBytes(...) | semmle.label | getBytes(...) |
+subpaths
+#select
+| GHSA-g5ww-5jh7-63cx.java:10:51:10:66 | getBytes(...) | GHSA-g5ww-5jh7-63cx.java:9:24:9:51 | getenv(...) : String | GHSA-g5ww-5jh7-63cx.java:10:51:10:66 | getBytes(...) | GHSA-g5ww-5jh7-63cx |
+| GHSA-g5ww-5jh7-63cx.java:19:26:19:30 | input | GHSA-g5ww-5jh7-63cx.java:17:24:17:50 | getenv(...) : String | GHSA-g5ww-5jh7-63cx.java:19:26:19:30 | input | GHSA-g5ww-5jh7-63cx |
+| GHSA-g5ww-5jh7-63cx.java:27:64:27:79 | getBytes(...) | GHSA-g5ww-5jh7-63cx.java:26:24:26:51 | getenv(...) : String | GHSA-g5ww-5jh7-63cx.java:27:64:27:79 | getBytes(...) | GHSA-g5ww-5jh7-63cx |

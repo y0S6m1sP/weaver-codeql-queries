@@ -1,0 +1,12 @@
+edges
+| GHSA-wxqc-pxw9-g2p8.java:9:24:9:52 | getenv(...) : String | GHSA-wxqc-pxw9-g2p8.java:11:50:11:54 | input | provenance | Src:MaD:46502  |
+| GHSA-wxqc-pxw9-g2p8.java:18:24:18:52 | getenv(...) : String | GHSA-wxqc-pxw9-g2p8.java:20:50:20:54 | input | provenance | Src:MaD:46502  |
+nodes
+| GHSA-wxqc-pxw9-g2p8.java:9:24:9:52 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-wxqc-pxw9-g2p8.java:11:50:11:54 | input | semmle.label | input |
+| GHSA-wxqc-pxw9-g2p8.java:18:24:18:52 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-wxqc-pxw9-g2p8.java:20:50:20:54 | input | semmle.label | input |
+subpaths
+#select
+| GHSA-wxqc-pxw9-g2p8.java:11:50:11:54 | input | GHSA-wxqc-pxw9-g2p8.java:9:24:9:52 | getenv(...) : String | GHSA-wxqc-pxw9-g2p8.java:11:50:11:54 | input | GHSA-wxqc-pxw9-g2p8 |
+| GHSA-wxqc-pxw9-g2p8.java:20:50:20:54 | input | GHSA-wxqc-pxw9-g2p8.java:18:24:18:52 | getenv(...) : String | GHSA-wxqc-pxw9-g2p8.java:20:50:20:54 | input | GHSA-wxqc-pxw9-g2p8 |

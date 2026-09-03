@@ -1,0 +1,2 @@
+| GHSA-9vjp-v76f-g363.java:9:38:9:61 | new SnappyFrameDecoder(...) | GHSA-9vjp-v76f-g363 |
+| GHSA-9vjp-v76f-g363.java:16:38:16:65 | new SnappyFrameDecoder(...) | GHSA-9vjp-v76f-g363 |

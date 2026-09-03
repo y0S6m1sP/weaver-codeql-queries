@@ -1,0 +1,12 @@
+edges
+| GHSA-hgjh-9rj2-g67j.java:8:22:8:48 | getenv(...) : String | GHSA-hgjh-9rj2-g67j.java:9:44:9:46 | url | provenance | Src:MaD:46502  |
+| GHSA-hgjh-9rj2-g67j.java:15:22:15:39 | nextLine(...) : String | GHSA-hgjh-9rj2-g67j.java:16:42:16:44 | url | provenance |  |
+nodes
+| GHSA-hgjh-9rj2-g67j.java:8:22:8:48 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-hgjh-9rj2-g67j.java:9:44:9:46 | url | semmle.label | url |
+| GHSA-hgjh-9rj2-g67j.java:15:22:15:39 | nextLine(...) : String | semmle.label | nextLine(...) : String |
+| GHSA-hgjh-9rj2-g67j.java:16:42:16:44 | url | semmle.label | url |
+subpaths
+#select
+| GHSA-hgjh-9rj2-g67j.java:9:44:9:46 | url | GHSA-hgjh-9rj2-g67j.java:8:22:8:48 | getenv(...) : String | GHSA-hgjh-9rj2-g67j.java:9:44:9:46 | url | GHSA-hgjh-9rj2-g67j |
+| GHSA-hgjh-9rj2-g67j.java:16:42:16:44 | url | GHSA-hgjh-9rj2-g67j.java:15:22:15:39 | nextLine(...) : String | GHSA-hgjh-9rj2-g67j.java:16:42:16:44 | url | GHSA-hgjh-9rj2-g67j |

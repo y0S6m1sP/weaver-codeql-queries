@@ -1,0 +1,12 @@
+edges
+| GHSA-jgvc-jfgh-rjvv.java:11:24:11:49 | getenv(...) : String | GHSA-jgvc-jfgh-rjvv.java:12:74:12:78 | token | provenance | Src:MaD:46502  |
+| GHSA-jgvc-jfgh-rjvv.java:19:24:19:49 | getenv(...) : String | GHSA-jgvc-jfgh-rjvv.java:24:26:24:30 | token | provenance | Src:MaD:46502  |
+nodes
+| GHSA-jgvc-jfgh-rjvv.java:11:24:11:49 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-jgvc-jfgh-rjvv.java:12:74:12:78 | token | semmle.label | token |
+| GHSA-jgvc-jfgh-rjvv.java:19:24:19:49 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-jgvc-jfgh-rjvv.java:24:26:24:30 | token | semmle.label | token |
+subpaths
+#select
+| GHSA-jgvc-jfgh-rjvv.java:12:74:12:78 | token | GHSA-jgvc-jfgh-rjvv.java:11:24:11:49 | getenv(...) : String | GHSA-jgvc-jfgh-rjvv.java:12:74:12:78 | token | GHSA-jgvc-jfgh-rjvv |
+| GHSA-jgvc-jfgh-rjvv.java:24:26:24:30 | token | GHSA-jgvc-jfgh-rjvv.java:19:24:19:49 | getenv(...) : String | GHSA-jgvc-jfgh-rjvv.java:24:26:24:30 | token | GHSA-jgvc-jfgh-rjvv |

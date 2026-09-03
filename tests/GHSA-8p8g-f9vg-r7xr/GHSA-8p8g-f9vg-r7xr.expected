@@ -1,0 +1,8 @@
+edges
+| GHSA-8p8g-f9vg-r7xr.java:15:21:15:47 | getenv(...) : String | GHSA-8p8g-f9vg-r7xr.java:16:25:16:26 | id | provenance | Src:MaD:46502  |
+nodes
+| GHSA-8p8g-f9vg-r7xr.java:15:21:15:47 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-8p8g-f9vg-r7xr.java:16:25:16:26 | id | semmle.label | id |
+subpaths
+#select
+| GHSA-8p8g-f9vg-r7xr.java:16:25:16:26 | id | GHSA-8p8g-f9vg-r7xr.java:15:21:15:47 | getenv(...) : String | GHSA-8p8g-f9vg-r7xr.java:16:25:16:26 | id | GHSA-8p8g-f9vg-r7xr |

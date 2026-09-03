@@ -1,0 +1,5 @@
+| GHSA-qw69-rqj8-6qw8.java:13:34:13:51 | getParts(...) | GHSA-qw69-rqj8-6qw8 |
+| GHSA-qw69-rqj8-6qw8.java:20:34:20:51 | getParts(...) | GHSA-qw69-rqj8-6qw8 |
+| GHSA-qw69-rqj8-6qw8.java:26:7:26:35 | TP3_MultipartConfigAnnotation | GHSA-qw69-rqj8-6qw8 |
+| GHSA-qw69-rqj8-6qw8.java:30:7:30:42 | TP4_JakartaMultipartConfigAnnotation | GHSA-qw69-rqj8-6qw8 |
+| GHSA-qw69-rqj8-6qw8.java:35:24:35:52 | getParameter(...) | GHSA-qw69-rqj8-6qw8 |

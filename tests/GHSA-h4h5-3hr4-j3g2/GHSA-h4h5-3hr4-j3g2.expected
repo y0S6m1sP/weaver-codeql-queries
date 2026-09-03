@@ -1,0 +1,20 @@
+edges
+| GHSA-h4h5-3hr4-j3g2.java:9:24:9:51 | getenv(...) : String | GHSA-h4h5-3hr4-j3g2.java:10:51:10:55 | input : String | provenance | Src:MaD:46502  |
+| GHSA-h4h5-3hr4-j3g2.java:10:51:10:55 | input : String | GHSA-h4h5-3hr4-j3g2.java:10:51:10:66 | getBytes(...) | provenance | MaD:46551 |
+| GHSA-h4h5-3hr4-j3g2.java:17:24:17:50 | getenv(...) : String | GHSA-h4h5-3hr4-j3g2.java:19:26:19:30 | input | provenance | Src:MaD:46502  |
+| GHSA-h4h5-3hr4-j3g2.java:26:24:26:51 | getenv(...) : String | GHSA-h4h5-3hr4-j3g2.java:27:64:27:68 | input : String | provenance | Src:MaD:46502  |
+| GHSA-h4h5-3hr4-j3g2.java:27:64:27:68 | input : String | GHSA-h4h5-3hr4-j3g2.java:27:64:27:79 | getBytes(...) | provenance | MaD:46551 |
+nodes
+| GHSA-h4h5-3hr4-j3g2.java:9:24:9:51 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-h4h5-3hr4-j3g2.java:10:51:10:55 | input : String | semmle.label | input : String |
+| GHSA-h4h5-3hr4-j3g2.java:10:51:10:66 | getBytes(...) | semmle.label | getBytes(...) |
+| GHSA-h4h5-3hr4-j3g2.java:17:24:17:50 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-h4h5-3hr4-j3g2.java:19:26:19:30 | input | semmle.label | input |
+| GHSA-h4h5-3hr4-j3g2.java:26:24:26:51 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-h4h5-3hr4-j3g2.java:27:64:27:68 | input : String | semmle.label | input : String |
+| GHSA-h4h5-3hr4-j3g2.java:27:64:27:79 | getBytes(...) | semmle.label | getBytes(...) |
+subpaths
+#select
+| GHSA-h4h5-3hr4-j3g2.java:10:51:10:66 | getBytes(...) | GHSA-h4h5-3hr4-j3g2.java:9:24:9:51 | getenv(...) : String | GHSA-h4h5-3hr4-j3g2.java:10:51:10:66 | getBytes(...) | GHSA-h4h5-3hr4-j3g2 |
+| GHSA-h4h5-3hr4-j3g2.java:19:26:19:30 | input | GHSA-h4h5-3hr4-j3g2.java:17:24:17:50 | getenv(...) : String | GHSA-h4h5-3hr4-j3g2.java:19:26:19:30 | input | GHSA-h4h5-3hr4-j3g2 |
+| GHSA-h4h5-3hr4-j3g2.java:27:64:27:79 | getBytes(...) | GHSA-h4h5-3hr4-j3g2.java:26:24:26:51 | getenv(...) : String | GHSA-h4h5-3hr4-j3g2.java:27:64:27:79 | getBytes(...) | GHSA-h4h5-3hr4-j3g2 |

@@ -1,0 +1,8 @@
+edges
+| GHSA-24rp-q3w6-vc56.java:8:26:8:55 | getenv(...) : String | GHSA-24rp-q3w6-vc56.java:9:25:9:31 | tainted | provenance | Src:MaD:46502  |
+nodes
+| GHSA-24rp-q3w6-vc56.java:8:26:8:55 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-24rp-q3w6-vc56.java:9:25:9:31 | tainted | semmle.label | tainted |
+subpaths
+#select
+| GHSA-24rp-q3w6-vc56.java:9:25:9:31 | tainted | GHSA-24rp-q3w6-vc56.java:8:26:8:55 | getenv(...) : String | GHSA-24rp-q3w6-vc56.java:9:25:9:31 | tainted | GHSA-24rp-q3w6-vc56 |

@@ -1,0 +1,15 @@
+edges
+| GHSA-55g7-9cwv-5qfv.java:10:26:10:57 | getenv(...) : String | GHSA-55g7-9cwv-5qfv.java:11:51:11:57 | tainted : String | provenance | Src:MaD:46502  |
+| GHSA-55g7-9cwv-5qfv.java:11:26:11:69 | new ByteArrayInputStream(...) : ByteArrayInputStream | GHSA-55g7-9cwv-5qfv.java:12:38:12:39 | in | provenance |  |
+| GHSA-55g7-9cwv-5qfv.java:11:51:11:57 | tainted : String | GHSA-55g7-9cwv-5qfv.java:11:51:11:68 | getBytes(...) : byte[] | provenance | MaD:46551 |
+| GHSA-55g7-9cwv-5qfv.java:11:51:11:68 | getBytes(...) : byte[] | GHSA-55g7-9cwv-5qfv.java:11:26:11:69 | new ByteArrayInputStream(...) : ByteArrayInputStream | provenance | MaD:46393 |
+| GHSA-55g7-9cwv-5qfv.java:11:51:11:68 | getBytes(...) : byte[] | GHSA-55g7-9cwv-5qfv.java:12:38:12:39 | in | provenance | inputStreamWrapper |
+nodes
+| GHSA-55g7-9cwv-5qfv.java:10:26:10:57 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-55g7-9cwv-5qfv.java:11:26:11:69 | new ByteArrayInputStream(...) : ByteArrayInputStream | semmle.label | new ByteArrayInputStream(...) : ByteArrayInputStream |
+| GHSA-55g7-9cwv-5qfv.java:11:51:11:57 | tainted : String | semmle.label | tainted : String |
+| GHSA-55g7-9cwv-5qfv.java:11:51:11:68 | getBytes(...) : byte[] | semmle.label | getBytes(...) : byte[] |
+| GHSA-55g7-9cwv-5qfv.java:12:38:12:39 | in | semmle.label | in |
+subpaths
+#select
+| GHSA-55g7-9cwv-5qfv.java:12:38:12:39 | in | GHSA-55g7-9cwv-5qfv.java:10:26:10:57 | getenv(...) : String | GHSA-55g7-9cwv-5qfv.java:12:38:12:39 | in | GHSA-55g7-9cwv-5qfv |

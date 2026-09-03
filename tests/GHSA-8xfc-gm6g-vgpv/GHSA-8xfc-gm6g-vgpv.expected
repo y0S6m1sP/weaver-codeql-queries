@@ -1,0 +1,26 @@
+edges
+| GHSA-8xfc-gm6g-vgpv.java:11:24:11:50 | getenv(...) : String | GHSA-8xfc-gm6g-vgpv.java:12:51:12:55 | input : String | provenance | Src:MaD:46502  |
+| GHSA-8xfc-gm6g-vgpv.java:12:26:12:67 | new ByteArrayInputStream(...) : ByteArrayInputStream | GHSA-8xfc-gm6g-vgpv.java:14:51:14:52 | in | provenance |  |
+| GHSA-8xfc-gm6g-vgpv.java:12:51:12:55 | input : String | GHSA-8xfc-gm6g-vgpv.java:12:51:12:66 | getBytes(...) : byte[] | provenance | MaD:46551 |
+| GHSA-8xfc-gm6g-vgpv.java:12:51:12:66 | getBytes(...) : byte[] | GHSA-8xfc-gm6g-vgpv.java:12:26:12:67 | new ByteArrayInputStream(...) : ByteArrayInputStream | provenance | MaD:46393 |
+| GHSA-8xfc-gm6g-vgpv.java:12:51:12:66 | getBytes(...) : byte[] | GHSA-8xfc-gm6g-vgpv.java:14:51:14:52 | in | provenance | inputStreamWrapper |
+| GHSA-8xfc-gm6g-vgpv.java:21:24:21:50 | getenv(...) : String | GHSA-8xfc-gm6g-vgpv.java:22:51:22:55 | input : String | provenance | Src:MaD:46502  |
+| GHSA-8xfc-gm6g-vgpv.java:22:26:22:67 | new ByteArrayInputStream(...) : ByteArrayInputStream | GHSA-8xfc-gm6g-vgpv.java:24:55:24:56 | in | provenance |  |
+| GHSA-8xfc-gm6g-vgpv.java:22:51:22:55 | input : String | GHSA-8xfc-gm6g-vgpv.java:22:51:22:66 | getBytes(...) : byte[] | provenance | MaD:46551 |
+| GHSA-8xfc-gm6g-vgpv.java:22:51:22:66 | getBytes(...) : byte[] | GHSA-8xfc-gm6g-vgpv.java:22:26:22:67 | new ByteArrayInputStream(...) : ByteArrayInputStream | provenance | MaD:46393 |
+| GHSA-8xfc-gm6g-vgpv.java:22:51:22:66 | getBytes(...) : byte[] | GHSA-8xfc-gm6g-vgpv.java:24:55:24:56 | in | provenance | inputStreamWrapper |
+nodes
+| GHSA-8xfc-gm6g-vgpv.java:11:24:11:50 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-8xfc-gm6g-vgpv.java:12:26:12:67 | new ByteArrayInputStream(...) : ByteArrayInputStream | semmle.label | new ByteArrayInputStream(...) : ByteArrayInputStream |
+| GHSA-8xfc-gm6g-vgpv.java:12:51:12:55 | input : String | semmle.label | input : String |
+| GHSA-8xfc-gm6g-vgpv.java:12:51:12:66 | getBytes(...) : byte[] | semmle.label | getBytes(...) : byte[] |
+| GHSA-8xfc-gm6g-vgpv.java:14:51:14:52 | in | semmle.label | in |
+| GHSA-8xfc-gm6g-vgpv.java:21:24:21:50 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-8xfc-gm6g-vgpv.java:22:26:22:67 | new ByteArrayInputStream(...) : ByteArrayInputStream | semmle.label | new ByteArrayInputStream(...) : ByteArrayInputStream |
+| GHSA-8xfc-gm6g-vgpv.java:22:51:22:55 | input : String | semmle.label | input : String |
+| GHSA-8xfc-gm6g-vgpv.java:22:51:22:66 | getBytes(...) : byte[] | semmle.label | getBytes(...) : byte[] |
+| GHSA-8xfc-gm6g-vgpv.java:24:55:24:56 | in | semmle.label | in |
+subpaths
+#select
+| GHSA-8xfc-gm6g-vgpv.java:14:51:14:52 | in | GHSA-8xfc-gm6g-vgpv.java:11:24:11:50 | getenv(...) : String | GHSA-8xfc-gm6g-vgpv.java:14:51:14:52 | in | GHSA-8xfc-gm6g-vgpv |
+| GHSA-8xfc-gm6g-vgpv.java:24:55:24:56 | in | GHSA-8xfc-gm6g-vgpv.java:21:24:21:50 | getenv(...) : String | GHSA-8xfc-gm6g-vgpv.java:24:55:24:56 | in | GHSA-8xfc-gm6g-vgpv |

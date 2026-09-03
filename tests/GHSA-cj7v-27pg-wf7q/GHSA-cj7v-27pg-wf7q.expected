@@ -1,0 +1,12 @@
+edges
+| GHSA-cj7v-27pg-wf7q.java:7:22:7:48 | getenv(...) : String | GHSA-cj7v-27pg-wf7q.java:8:35:8:37 | url | provenance | Src:MaD:46502  |
+| GHSA-cj7v-27pg-wf7q.java:15:22:15:48 | getenv(...) : String | GHSA-cj7v-27pg-wf7q.java:17:19:17:21 | url | provenance | Src:MaD:46502  |
+nodes
+| GHSA-cj7v-27pg-wf7q.java:7:22:7:48 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-cj7v-27pg-wf7q.java:8:35:8:37 | url | semmle.label | url |
+| GHSA-cj7v-27pg-wf7q.java:15:22:15:48 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-cj7v-27pg-wf7q.java:17:19:17:21 | url | semmle.label | url |
+subpaths
+#select
+| GHSA-cj7v-27pg-wf7q.java:8:35:8:37 | url | GHSA-cj7v-27pg-wf7q.java:7:22:7:48 | getenv(...) : String | GHSA-cj7v-27pg-wf7q.java:8:35:8:37 | url | GHSA-cj7v-27pg-wf7q |
+| GHSA-cj7v-27pg-wf7q.java:17:19:17:21 | url | GHSA-cj7v-27pg-wf7q.java:15:22:15:48 | getenv(...) : String | GHSA-cj7v-27pg-wf7q.java:17:19:17:21 | url | GHSA-cj7v-27pg-wf7q |

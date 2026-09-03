@@ -1,0 +1,6 @@
+name: weaver/query-tests
+version: 0.0.0
+dependencies:
+  getting-started/codeql-extra-queries-java: "*"
+extractor: java-kotlin
+tests: .

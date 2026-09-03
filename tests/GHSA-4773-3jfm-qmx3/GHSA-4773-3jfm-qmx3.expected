@@ -1,0 +1,4 @@
+| GHSA-4773-3jfm-qmx3.java:8:9:8:33 | scriptTemplate(...) | GHSA-4773-3jfm-qmx3 |
+| GHSA-4773-3jfm-qmx3.java:14:16:14:45 | new ScriptTemplateConfigurer(...) | GHSA-4773-3jfm-qmx3 |
+| GHSA-4773-3jfm-qmx3.java:20:9:20:33 | scriptTemplate(...) | GHSA-4773-3jfm-qmx3 |
+| GHSA-4773-3jfm-qmx3.java:26:16:26:89 | new ScriptTemplateConfigurer(...) | GHSA-4773-3jfm-qmx3 |

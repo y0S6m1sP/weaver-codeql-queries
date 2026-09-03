@@ -1,0 +1,12 @@
+edges
+| GHSA-558x-2xjg-6232.java:9:24:9:52 | getenv(...) : String | GHSA-558x-2xjg-6232.java:11:50:11:54 | input | provenance | Src:MaD:46502  |
+| GHSA-558x-2xjg-6232.java:18:24:18:52 | getenv(...) : String | GHSA-558x-2xjg-6232.java:20:50:20:54 | input | provenance | Src:MaD:46502  |
+nodes
+| GHSA-558x-2xjg-6232.java:9:24:9:52 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-558x-2xjg-6232.java:11:50:11:54 | input | semmle.label | input |
+| GHSA-558x-2xjg-6232.java:18:24:18:52 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-558x-2xjg-6232.java:20:50:20:54 | input | semmle.label | input |
+subpaths
+#select
+| GHSA-558x-2xjg-6232.java:11:50:11:54 | input | GHSA-558x-2xjg-6232.java:9:24:9:52 | getenv(...) : String | GHSA-558x-2xjg-6232.java:11:50:11:54 | input | GHSA-558x-2xjg-6232 |
+| GHSA-558x-2xjg-6232.java:20:50:20:54 | input | GHSA-558x-2xjg-6232.java:18:24:18:52 | getenv(...) : String | GHSA-558x-2xjg-6232.java:20:50:20:54 | input | GHSA-558x-2xjg-6232 |

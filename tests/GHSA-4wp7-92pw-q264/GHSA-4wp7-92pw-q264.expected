@@ -1,0 +1,2 @@
+| GHSA-4wp7-92pw-q264.java:14:9:14:56 | setDisallowedFields(...) | GHSA-4wp7-92pw-q264 |
+| GHSA-4wp7-92pw-q264.java:21:9:21:48 | setAllowedFields(...) | GHSA-4wp7-92pw-q264 |

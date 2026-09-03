@@ -1,0 +1,12 @@
+edges
+| GHSA-ccgv-vj62-xf9h.java:8:22:8:48 | getenv(...) : String | GHSA-ccgv-vj62-xf9h.java:9:44:9:46 | url | provenance | Src:MaD:46502  |
+| GHSA-ccgv-vj62-xf9h.java:15:22:15:39 | nextLine(...) : String | GHSA-ccgv-vj62-xf9h.java:16:42:16:44 | url | provenance |  |
+nodes
+| GHSA-ccgv-vj62-xf9h.java:8:22:8:48 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-ccgv-vj62-xf9h.java:9:44:9:46 | url | semmle.label | url |
+| GHSA-ccgv-vj62-xf9h.java:15:22:15:39 | nextLine(...) : String | semmle.label | nextLine(...) : String |
+| GHSA-ccgv-vj62-xf9h.java:16:42:16:44 | url | semmle.label | url |
+subpaths
+#select
+| GHSA-ccgv-vj62-xf9h.java:9:44:9:46 | url | GHSA-ccgv-vj62-xf9h.java:8:22:8:48 | getenv(...) : String | GHSA-ccgv-vj62-xf9h.java:9:44:9:46 | url | GHSA-ccgv-vj62-xf9h |
+| GHSA-ccgv-vj62-xf9h.java:16:42:16:44 | url | GHSA-ccgv-vj62-xf9h.java:15:22:15:39 | nextLine(...) : String | GHSA-ccgv-vj62-xf9h.java:16:42:16:44 | url | GHSA-ccgv-vj62-xf9h |

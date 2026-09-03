@@ -1,0 +1,2 @@
+| GHSA-355h-qmc2-wpwf.java:9:29:9:51 | new HttpParser(...) | GHSA-355h-qmc2-wpwf |
+| GHSA-355h-qmc2-wpwf.java:16:41:16:67 | new HttpConnectionFactory(...) | GHSA-355h-qmc2-wpwf |

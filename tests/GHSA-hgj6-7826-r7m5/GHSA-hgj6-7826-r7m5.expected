@@ -1,0 +1,8 @@
+edges
+| GHSA-hgj6-7826-r7m5.java:9:24:9:53 | getenv(...) : String | GHSA-hgj6-7826-r7m5.java:12:42:12:46 | input | provenance | Src:MaD:46502  |
+nodes
+| GHSA-hgj6-7826-r7m5.java:9:24:9:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-hgj6-7826-r7m5.java:12:42:12:46 | input | semmle.label | input |
+subpaths
+#select
+| GHSA-hgj6-7826-r7m5.java:12:42:12:46 | input | GHSA-hgj6-7826-r7m5.java:9:24:9:53 | getenv(...) : String | GHSA-hgj6-7826-r7m5.java:12:42:12:46 | input | GHSA-hgj6-7826-r7m5 |

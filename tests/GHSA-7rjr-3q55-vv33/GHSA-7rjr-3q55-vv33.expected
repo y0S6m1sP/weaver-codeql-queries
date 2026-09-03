@@ -1,0 +1,20 @@
+edges
+| GHSA-7rjr-3q55-vv33.java:10:24:10:53 | getenv(...) : String | GHSA-7rjr-3q55-vv33.java:11:30:11:34 | input | provenance | Src:MaD:46502  |
+| GHSA-7rjr-3q55-vv33.java:17:24:17:53 | getenv(...) : String | GHSA-7rjr-3q55-vv33.java:18:37:18:41 | input | provenance | Src:MaD:46502  |
+| GHSA-7rjr-3q55-vv33.java:24:24:24:53 | getenv(...) : String | GHSA-7rjr-3q55-vv33.java:26:28:26:32 | input : String | provenance | Src:MaD:46502  |
+| GHSA-7rjr-3q55-vv33.java:26:9:26:11 | ctx [post update] : HashMap [<map.value>] : String | GHSA-7rjr-3q55-vv33.java:27:30:27:32 | ctx | provenance |  |
+| GHSA-7rjr-3q55-vv33.java:26:28:26:32 | input : String | GHSA-7rjr-3q55-vv33.java:26:9:26:11 | ctx [post update] : HashMap [<map.value>] : String | provenance | MaD:47752 |
+nodes
+| GHSA-7rjr-3q55-vv33.java:10:24:10:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-7rjr-3q55-vv33.java:11:30:11:34 | input | semmle.label | input |
+| GHSA-7rjr-3q55-vv33.java:17:24:17:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-7rjr-3q55-vv33.java:18:37:18:41 | input | semmle.label | input |
+| GHSA-7rjr-3q55-vv33.java:24:24:24:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-7rjr-3q55-vv33.java:26:9:26:11 | ctx [post update] : HashMap [<map.value>] : String | semmle.label | ctx [post update] : HashMap [<map.value>] : String |
+| GHSA-7rjr-3q55-vv33.java:26:28:26:32 | input : String | semmle.label | input : String |
+| GHSA-7rjr-3q55-vv33.java:27:30:27:32 | ctx | semmle.label | ctx |
+subpaths
+#select
+| GHSA-7rjr-3q55-vv33.java:11:30:11:34 | input | GHSA-7rjr-3q55-vv33.java:10:24:10:53 | getenv(...) : String | GHSA-7rjr-3q55-vv33.java:11:30:11:34 | input | GHSA-7rjr-3q55-vv33 |
+| GHSA-7rjr-3q55-vv33.java:18:37:18:41 | input | GHSA-7rjr-3q55-vv33.java:17:24:17:53 | getenv(...) : String | GHSA-7rjr-3q55-vv33.java:18:37:18:41 | input | GHSA-7rjr-3q55-vv33 |
+| GHSA-7rjr-3q55-vv33.java:27:30:27:32 | ctx | GHSA-7rjr-3q55-vv33.java:24:24:24:53 | getenv(...) : String | GHSA-7rjr-3q55-vv33.java:27:30:27:32 | ctx | GHSA-7rjr-3q55-vv33 |

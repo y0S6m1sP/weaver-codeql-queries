@@ -1,0 +1,12 @@
+edges
+| GHSA-fjpj-2g6w-x25r.java:8:26:8:49 | getenv(...) : String | GHSA-fjpj-2g6w-x25r.java:9:24:9:30 | tainted : String | provenance | Src:MaD:46502  |
+| GHSA-fjpj-2g6w-x25r.java:9:24:9:30 | tainted : String | GHSA-fjpj-2g6w-x25r.java:9:24:9:44 | toCharArray(...) : char[] | provenance | MaD:46570 |
+| GHSA-fjpj-2g6w-x25r.java:9:24:9:44 | toCharArray(...) : char[] | GHSA-fjpj-2g6w-x25r.java:10:32:10:36 | chars | provenance |  |
+nodes
+| GHSA-fjpj-2g6w-x25r.java:8:26:8:49 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-fjpj-2g6w-x25r.java:9:24:9:30 | tainted : String | semmle.label | tainted : String |
+| GHSA-fjpj-2g6w-x25r.java:9:24:9:44 | toCharArray(...) : char[] | semmle.label | toCharArray(...) : char[] |
+| GHSA-fjpj-2g6w-x25r.java:10:32:10:36 | chars | semmle.label | chars |
+subpaths
+#select
+| GHSA-fjpj-2g6w-x25r.java:10:32:10:36 | chars | GHSA-fjpj-2g6w-x25r.java:8:26:8:49 | getenv(...) : String | GHSA-fjpj-2g6w-x25r.java:10:32:10:36 | chars | GHSA-fjpj-2g6w-x25r |

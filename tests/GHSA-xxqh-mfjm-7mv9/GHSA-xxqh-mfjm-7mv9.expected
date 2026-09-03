@@ -1,0 +1,2 @@
+| GHSA-xxqh-mfjm-7mv9.java:10:38:10:61 | new HttpRequestDecoder(...) | GHSA-xxqh-mfjm-7mv9 |
+| GHSA-xxqh-mfjm-7mv9.java:17:33:17:53 | new HttpServerCodec(...) | GHSA-xxqh-mfjm-7mv9 |

@@ -1,0 +1,4 @@
+| GHSA-3p8m-j85q-pgmj.java:15:33:15:51 | new BrotliDecoder(...) | GHSA-3p8m-j85q-pgmj |
+| GHSA-3p8m-j85q-pgmj.java:22:32:22:49 | new JZlibDecoder(...) | GHSA-3p8m-j85q-pgmj |
+| GHSA-3p8m-j85q-pgmj.java:29:34:29:53 | new JdkZlibDecoder(...) | GHSA-3p8m-j85q-pgmj |
+| GHSA-3p8m-j85q-pgmj.java:36:31:36:47 | new ZstdDecoder(...) | GHSA-3p8m-j85q-pgmj |

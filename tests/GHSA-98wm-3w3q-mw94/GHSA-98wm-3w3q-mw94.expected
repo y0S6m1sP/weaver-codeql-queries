@@ -1,0 +1,12 @@
+edges
+| GHSA-98wm-3w3q-mw94.java:7:24:7:53 | getenv(...) : String | GHSA-98wm-3w3q-mw94.java:9:19:9:23 | input | provenance | Src:MaD:46502  |
+| GHSA-98wm-3w3q-mw94.java:15:24:15:53 | getenv(...) : String | GHSA-98wm-3w3q-mw94.java:17:21:17:25 | input | provenance | Src:MaD:46502  |
+nodes
+| GHSA-98wm-3w3q-mw94.java:7:24:7:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-98wm-3w3q-mw94.java:9:19:9:23 | input | semmle.label | input |
+| GHSA-98wm-3w3q-mw94.java:15:24:15:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-98wm-3w3q-mw94.java:17:21:17:25 | input | semmle.label | input |
+subpaths
+#select
+| GHSA-98wm-3w3q-mw94.java:9:19:9:23 | input | GHSA-98wm-3w3q-mw94.java:7:24:7:53 | getenv(...) : String | GHSA-98wm-3w3q-mw94.java:9:19:9:23 | input | GHSA-98wm-3w3q-mw94 |
+| GHSA-98wm-3w3q-mw94.java:17:21:17:25 | input | GHSA-98wm-3w3q-mw94.java:15:24:15:53 | getenv(...) : String | GHSA-98wm-3w3q-mw94.java:17:21:17:25 | input | GHSA-98wm-3w3q-mw94 |

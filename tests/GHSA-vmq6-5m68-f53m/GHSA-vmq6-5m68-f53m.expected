@@ -1,0 +1,2 @@
+| GHSA-vmq6-5m68-f53m.java:10:41:10:66 | new ServerSocketReceiver(...) | GHSA-vmq6-5m68-f53m |
+| GHSA-vmq6-5m68-f53m.java:17:35:17:54 | new SocketReceiver(...) | GHSA-vmq6-5m68-f53m |

@@ -1,0 +1,8 @@
+edges
+| GHSA-rfmp-97jj-h8m6.java:7:24:7:53 | getenv(...) : String | GHSA-rfmp-97jj-h8m6.java:8:55:8:59 | input | provenance | Src:MaD:46502  |
+nodes
+| GHSA-rfmp-97jj-h8m6.java:7:24:7:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-rfmp-97jj-h8m6.java:8:55:8:59 | input | semmle.label | input |
+subpaths
+#select
+| GHSA-rfmp-97jj-h8m6.java:8:55:8:59 | input | GHSA-rfmp-97jj-h8m6.java:7:24:7:53 | getenv(...) : String | GHSA-rfmp-97jj-h8m6.java:8:55:8:59 | input | GHSA-rfmp-97jj-h8m6 |

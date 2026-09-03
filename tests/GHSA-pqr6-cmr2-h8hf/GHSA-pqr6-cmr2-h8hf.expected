@@ -1,0 +1,10 @@
+edges
+| GHSA-pqr6-cmr2-h8hf.java:14:13:14:18 | values [post update] : int[] [[]] : Number | GHSA-pqr6-cmr2-h8hf.java:16:35:16:40 | values | provenance |  |
+| GHSA-pqr6-cmr2-h8hf.java:14:25:14:41 | nextInt(...) : Number | GHSA-pqr6-cmr2-h8hf.java:14:13:14:18 | values [post update] : int[] [[]] : Number | provenance |  |
+nodes
+| GHSA-pqr6-cmr2-h8hf.java:14:13:14:18 | values [post update] : int[] [[]] : Number | semmle.label | values [post update] : int[] [[]] : Number |
+| GHSA-pqr6-cmr2-h8hf.java:14:25:14:41 | nextInt(...) : Number | semmle.label | nextInt(...) : Number |
+| GHSA-pqr6-cmr2-h8hf.java:16:35:16:40 | values | semmle.label | values |
+subpaths
+#select
+| GHSA-pqr6-cmr2-h8hf.java:16:35:16:40 | values | GHSA-pqr6-cmr2-h8hf.java:14:25:14:41 | nextInt(...) : Number | GHSA-pqr6-cmr2-h8hf.java:16:35:16:40 | values | GHSA-pqr6-cmr2-h8hf |

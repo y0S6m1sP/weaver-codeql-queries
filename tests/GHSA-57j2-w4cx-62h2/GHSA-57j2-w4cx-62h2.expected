@@ -1,0 +1,8 @@
+edges
+| GHSA-57j2-w4cx-62h2.java:8:24:8:53 | getenv(...) : String | GHSA-57j2-w4cx-62h2.java:10:42:10:46 | input | provenance | Src:MaD:46502  |
+nodes
+| GHSA-57j2-w4cx-62h2.java:8:24:8:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-57j2-w4cx-62h2.java:10:42:10:46 | input | semmle.label | input |
+subpaths
+#select
+| GHSA-57j2-w4cx-62h2.java:10:42:10:46 | input | GHSA-57j2-w4cx-62h2.java:8:24:8:53 | getenv(...) : String | GHSA-57j2-w4cx-62h2.java:10:42:10:46 | input | GHSA-57j2-w4cx-62h2 |

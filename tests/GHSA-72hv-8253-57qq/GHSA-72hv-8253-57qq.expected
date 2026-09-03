@@ -1,0 +1,2 @@
+| GHSA-72hv-8253-57qq.java:11:16:11:57 | createNonBlockingByteArrayParser(...) | GHSA-72hv-8253-57qq |
+| GHSA-72hv-8253-57qq.java:18:16:18:58 | createNonBlockingByteBufferParser(...) | GHSA-72hv-8253-57qq |

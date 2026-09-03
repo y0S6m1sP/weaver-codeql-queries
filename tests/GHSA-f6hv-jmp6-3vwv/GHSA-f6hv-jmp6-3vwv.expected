@@ -1,0 +1,2 @@
+| GHSA-f6hv-jmp6-3vwv.java:13:48:13:76 | new HttpContentDecompressor(...) | GHSA-f6hv-jmp6-3vwv |
+| GHSA-f6hv-jmp6-3vwv.java:22:13:22:88 | new DelegatingDecompressorFrameListener(...) | GHSA-f6hv-jmp6-3vwv |

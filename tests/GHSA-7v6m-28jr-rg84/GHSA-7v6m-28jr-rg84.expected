@@ -1,0 +1,12 @@
+edges
+| GHSA-7v6m-28jr-rg84.java:5:26:5:58 | getenv(...) : String | GHSA-7v6m-28jr-rg84.java:6:54:6:60 | message | provenance | Src:MaD:46502 Sink:MaD:48606 |
+| GHSA-7v6m-28jr-rg84.java:13:26:13:58 | getenv(...) : String | GHSA-7v6m-28jr-rg84.java:14:54:14:60 | message | provenance | Src:MaD:46502  |
+nodes
+| GHSA-7v6m-28jr-rg84.java:5:26:5:58 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-7v6m-28jr-rg84.java:6:54:6:60 | message | semmle.label | message |
+| GHSA-7v6m-28jr-rg84.java:13:26:13:58 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-7v6m-28jr-rg84.java:14:54:14:60 | message | semmle.label | message |
+subpaths
+#select
+| GHSA-7v6m-28jr-rg84.java:6:54:6:60 | message | GHSA-7v6m-28jr-rg84.java:5:26:5:58 | getenv(...) : String | GHSA-7v6m-28jr-rg84.java:6:54:6:60 | message | GHSA-7v6m-28jr-rg84 |
+| GHSA-7v6m-28jr-rg84.java:14:54:14:60 | message | GHSA-7v6m-28jr-rg84.java:13:26:13:58 | getenv(...) : String | GHSA-7v6m-28jr-rg84.java:14:54:14:60 | message | GHSA-7v6m-28jr-rg84 |

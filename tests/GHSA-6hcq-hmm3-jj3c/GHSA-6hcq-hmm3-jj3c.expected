@@ -1,0 +1,24 @@
+edges
+| GHSA-6hcq-hmm3-jj3c.java:8:21:8:45 | getenv(...) : String | GHSA-6hcq-hmm3-jj3c.java:9:46:9:47 | id | provenance | Src:MaD:46502  |
+| GHSA-6hcq-hmm3-jj3c.java:15:28:15:54 | getenv(...) : String | GHSA-6hcq-hmm3-jj3c.java:16:49:16:57 | eventName | provenance | Src:MaD:46502  |
+| GHSA-6hcq-hmm3-jj3c.java:22:21:22:45 | getenv(...) : String | GHSA-6hcq-hmm3-jj3c.java:23:31:23:32 | id | provenance | Src:MaD:46502  |
+| GHSA-6hcq-hmm3-jj3c.java:29:23:29:49 | getenv(...) : String | GHSA-6hcq-hmm3-jj3c.java:30:33:30:36 | name | provenance | Src:MaD:46502  |
+| GHSA-6hcq-hmm3-jj3c.java:36:26:36:55 | getenv(...) : String | GHSA-6hcq-hmm3-jj3c.java:37:36:37:42 | comment | provenance | Src:MaD:46502  |
+nodes
+| GHSA-6hcq-hmm3-jj3c.java:8:21:8:45 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-6hcq-hmm3-jj3c.java:9:46:9:47 | id | semmle.label | id |
+| GHSA-6hcq-hmm3-jj3c.java:15:28:15:54 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-6hcq-hmm3-jj3c.java:16:49:16:57 | eventName | semmle.label | eventName |
+| GHSA-6hcq-hmm3-jj3c.java:22:21:22:45 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-6hcq-hmm3-jj3c.java:23:31:23:32 | id | semmle.label | id |
+| GHSA-6hcq-hmm3-jj3c.java:29:23:29:49 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-6hcq-hmm3-jj3c.java:30:33:30:36 | name | semmle.label | name |
+| GHSA-6hcq-hmm3-jj3c.java:36:26:36:55 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-6hcq-hmm3-jj3c.java:37:36:37:42 | comment | semmle.label | comment |
+subpaths
+#select
+| GHSA-6hcq-hmm3-jj3c.java:9:46:9:47 | id | GHSA-6hcq-hmm3-jj3c.java:8:21:8:45 | getenv(...) : String | GHSA-6hcq-hmm3-jj3c.java:9:46:9:47 | id | GHSA-6hcq-hmm3-jj3c |
+| GHSA-6hcq-hmm3-jj3c.java:16:49:16:57 | eventName | GHSA-6hcq-hmm3-jj3c.java:15:28:15:54 | getenv(...) : String | GHSA-6hcq-hmm3-jj3c.java:16:49:16:57 | eventName | GHSA-6hcq-hmm3-jj3c |
+| GHSA-6hcq-hmm3-jj3c.java:23:31:23:32 | id | GHSA-6hcq-hmm3-jj3c.java:22:21:22:45 | getenv(...) : String | GHSA-6hcq-hmm3-jj3c.java:23:31:23:32 | id | GHSA-6hcq-hmm3-jj3c |
+| GHSA-6hcq-hmm3-jj3c.java:30:33:30:36 | name | GHSA-6hcq-hmm3-jj3c.java:29:23:29:49 | getenv(...) : String | GHSA-6hcq-hmm3-jj3c.java:30:33:30:36 | name | GHSA-6hcq-hmm3-jj3c |
+| GHSA-6hcq-hmm3-jj3c.java:37:36:37:42 | comment | GHSA-6hcq-hmm3-jj3c.java:36:26:36:55 | getenv(...) : String | GHSA-6hcq-hmm3-jj3c.java:37:36:37:42 | comment | GHSA-6hcq-hmm3-jj3c |

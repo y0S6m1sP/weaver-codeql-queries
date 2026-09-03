@@ -1,0 +1,12 @@
+edges
+| GHSA-wjxj-5m7g-mg7q.java:9:24:9:48 | getenv(...) : String | GHSA-wjxj-5m7g-mg7q.java:10:42:10:46 | input : String | provenance | Src:MaD:46502  |
+| GHSA-wjxj-5m7g-mg7q.java:10:25:10:47 | new StringReader(...) : StringReader | GHSA-wjxj-5m7g-mg7q.java:11:42:11:47 | reader | provenance |  |
+| GHSA-wjxj-5m7g-mg7q.java:10:42:10:46 | input : String | GHSA-wjxj-5m7g-mg7q.java:10:25:10:47 | new StringReader(...) : StringReader | provenance | MaD:46438 |
+nodes
+| GHSA-wjxj-5m7g-mg7q.java:9:24:9:48 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-wjxj-5m7g-mg7q.java:10:25:10:47 | new StringReader(...) : StringReader | semmle.label | new StringReader(...) : StringReader |
+| GHSA-wjxj-5m7g-mg7q.java:10:42:10:46 | input : String | semmle.label | input : String |
+| GHSA-wjxj-5m7g-mg7q.java:11:42:11:47 | reader | semmle.label | reader |
+subpaths
+#select
+| GHSA-wjxj-5m7g-mg7q.java:11:42:11:47 | reader | GHSA-wjxj-5m7g-mg7q.java:9:24:9:48 | getenv(...) : String | GHSA-wjxj-5m7g-mg7q.java:11:42:11:47 | reader | GHSA-wjxj-5m7g-mg7q |

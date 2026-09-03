@@ -1,0 +1,15 @@
+edges
+| GHSA-3x8x-79m2-3w2w.java:9:24:9:53 | getenv(...) : String | GHSA-3x8x-79m2-3w2w.java:10:24:10:28 | input : String | provenance | Src:MaD:46502  |
+| GHSA-3x8x-79m2-3w2w.java:10:24:10:28 | input : String | GHSA-3x8x-79m2-3w2w.java:10:24:10:39 | getBytes(...) : byte[] | provenance | MaD:46551 |
+| GHSA-3x8x-79m2-3w2w.java:10:24:10:39 | getBytes(...) : byte[] | GHSA-3x8x-79m2-3w2w.java:11:55:11:85 | new ByteArrayInputStream(...) | provenance | inputStreamWrapper |
+| GHSA-3x8x-79m2-3w2w.java:10:24:10:39 | getBytes(...) : byte[] | GHSA-3x8x-79m2-3w2w.java:11:80:11:84 | bytes : byte[] | provenance |  |
+| GHSA-3x8x-79m2-3w2w.java:11:80:11:84 | bytes : byte[] | GHSA-3x8x-79m2-3w2w.java:11:55:11:85 | new ByteArrayInputStream(...) | provenance | MaD:46393 |
+nodes
+| GHSA-3x8x-79m2-3w2w.java:9:24:9:53 | getenv(...) : String | semmle.label | getenv(...) : String |
+| GHSA-3x8x-79m2-3w2w.java:10:24:10:28 | input : String | semmle.label | input : String |
+| GHSA-3x8x-79m2-3w2w.java:10:24:10:39 | getBytes(...) : byte[] | semmle.label | getBytes(...) : byte[] |
+| GHSA-3x8x-79m2-3w2w.java:11:55:11:85 | new ByteArrayInputStream(...) | semmle.label | new ByteArrayInputStream(...) |
+| GHSA-3x8x-79m2-3w2w.java:11:80:11:84 | bytes : byte[] | semmle.label | bytes : byte[] |
+subpaths
+#select
+| GHSA-3x8x-79m2-3w2w.java:11:55:11:85 | new ByteArrayInputStream(...) | GHSA-3x8x-79m2-3w2w.java:9:24:9:53 | getenv(...) : String | GHSA-3x8x-79m2-3w2w.java:11:55:11:85 | new ByteArrayInputStream(...) | GHSA-3x8x-79m2-3w2w |
